@@ -1,0 +1,10 @@
+{
+  "formato": 1,
+  "noticias": [
+    {
+      "fecha": "2026-12-01",
+      "titulo": "Versión 1.0.1",
+      "texto": "Quitamos AmbientSounds y Abridged. Prueba de noticias del launcher."
+    }
+  ]
+}
