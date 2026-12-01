@@ -2753,11 +2753,6 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
-file = "mods/abridged-2.0.2-neoforge-21.1.pw.toml"
-hash = "d23a92b2d15c017904101b6f0db5fe4a88b1e8a0693424d15c6645b54f0c4f01"
-metafile = true
-
-[[files]]
 file = "mods/accents-neoforge-1.21.1-2.0.3.pw.toml"
 hash = "e86e30561ddac32f9202f508cccf76ffebfdf9eabda0152d524daf0040f784e6"
 metafile = true
@@ -2810,11 +2805,6 @@ metafile = true
 [[files]]
 file = "mods/almanac-1.21.1-2-neoforge-1.5.2.pw.toml"
 hash = "e5464226a9be384b2c36153231d5bea714f87b617a53141807d8fb73597e3c91"
-metafile = true
-
-[[files]]
-file = "mods/ambientsounds_neoforge_v6.3.11_mc1.21.1.pw.toml"
-hash = "781e43bc16341d0c36ee930819d4127b1563e018953cee34a92180669df6e417"
 metafile = true
 
 [[files]]
@@ -3440,11 +3430,6 @@ metafile = true
 [[files]]
 file = "mods/inventory_use-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "0bb144f0107d1013e2e8b8c4c765f08bb40518063429afad2afda7a208beb362"
-metafile = true
-
-[[files]]
-file = "mods/inventoryparticles-4.0.0-1.21.1-neoforge.pw.toml"
-hash = "58a6cb54400fee9613a3f7223fe158bea3ad29ba0e85febde01247a713842364"
 metafile = true
 
 [[files]]
