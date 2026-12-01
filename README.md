@@ -1,5 +1,6 @@
 # FDZ Modpacks
 sitio = https://frankodiazdev.github.io/fdz-modpacks/
+
 Repo de los modpacks de FDZ Launcher. GitHub Pages lo publica como un sitio estático y el launcher de los
 jugadores lo lee para **instalar los packs, actualizarlos y mostrar su ficha**. Tú armas cada pack en Prism y lo
 publicas con un comando.
