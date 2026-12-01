@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# El contenido de los packs se sirve byte a byte: sus hashes (index.toml) se calculan sobre el archivo local.
+packs/** -text
