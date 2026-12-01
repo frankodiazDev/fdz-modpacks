@@ -32,6 +32,9 @@ def hacer_mrpack(ruta: Path, jars: dict | None = None, extra: dict | None = None
              "downloads": ["https://cdn.modrinth.com/data/x/versions/y/accents-1.0.jar"], "env": {"client": "required", "server": "required"}},
             {"path": "mods/abridged.jar", "hashes": {"sha1": "2" * 40, "sha512": "b" * 128},
              "downloads": ["https://cdn.modrinth.com/data/x/versions/y/abridged.jar"], "env": {"client": "unsupported", "server": "required"}},
+            # Prism exporta así un mod desactivado (.jar.disabled)
+            {"path": "mods/ambientsounds.jar", "hashes": {"sha1": "3" * 40, "sha512": "c" * 128},
+             "downloads": ["https://cdn.modrinth.com/data/x/versions/y/ambientsounds.jar"], "env": {"client": "optional", "server": "unsupported"}},
         ],
     }
     archivos = {
@@ -181,6 +184,8 @@ class PruebasPublicar(unittest.TestCase):
         self.assertFalse((pack / "mods" / "cf-mod.jar").exists())  # NUNCA se sube un jar de CurseForge
         self.assertFalse((pack / "mods" / "enmodrinth.jar").exists())
         self.assertEqual(informe["omitidos_servidor"], ["mods/abridged.jar"])
+        self.assertEqual(informe["omitidos_desactivados"], ["mods/ambientsounds.jar"])
+        self.assertFalse(any("ambientsounds" in f["file"] for f in index["files"]))
         metafiles = [f for f in index["files"] if f.get("metafile")]
         self.assertEqual(len(metafiles), 3)
         cf = next(tomllib.loads((pack / f["file"]).read_text(encoding="utf-8")) for f in metafiles if "cf-mod" in f["file"])

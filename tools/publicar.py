@@ -289,6 +289,7 @@ class Resultado:
     curseforge: list = field(default_factory=list)
     propios: list = field(default_factory=list)  # (ruta, tamaño)
     omitidos_servidor: list = field(default_factory=list)
+    omitidos_desactivados: list = field(default_factory=list)
     avisos: list = field(default_factory=list)
     mundo_zip: bytes | None = None
     mundo_nombre: str | None = None
@@ -323,6 +324,10 @@ def procesar_mods(zip_: zipfile.ZipFile, indice: dict, resultado: Resultado, cla
         env = archivo.get("env") or {}
         if env.get("client") == "unsupported":
             resultado.omitidos_servidor.append(ruta)  # mod solo de servidor: no va en el cliente
+            continue
+        if env.get("client") == "optional":
+            # Prism exporta así los mods desactivados (.jar.disabled). Un pack de FDZ no tiene mods opcionales: no va.
+            resultado.omitidos_desactivados.append(ruta)
             continue
         urls = archivo.get("downloads") or []
         sha512 = (archivo.get("hashes") or {}).get("sha512")
@@ -629,6 +634,7 @@ def construir_informe(carpeta_pack: Path, resultado: Resultado, id_pack: str, ve
         "mods_curseforge": len(resultado.curseforge),
         "mods_propios": resultado.propios,
         "omitidos_servidor": resultado.omitidos_servidor,
+        "omitidos_desactivados": resultado.omitidos_desactivados,
         "avisos": resultado.avisos,
         "mundo": resultado.mundo_nombre,
         "tamano_nuevo": sum(len(e.datos) for e in resultado.entradas if not e.metafile) + len(resultado.mundo_zip or b""),
@@ -732,6 +738,7 @@ def mostrar_informe(informe: dict):
     lista("Archivos quitados", informe["archivos_quitados"])
     lista("Mods propios (van en el repo)", [f"{r}  {tamano_legible(t)}" for r, t in informe["mods_propios"]])
     lista("Mods solo de servidor (no se instalan en el cliente)", informe["omitidos_servidor"])
+    lista("Mods desactivados en Prism (no van en el pack)", informe["omitidos_desactivados"])
     if informe.get("mundo"):
         print(f"\nMundo: {informe['mundo']}")
     for aviso in informe["avisos"]:
