@@ -1,0 +1,8 @@
+name = "gardentrails-neoforge-1.21.1-0.2.4"
+filename = "gardentrails-neoforge-1.21.1-0.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "a6976e2815db48b3fdcaf2e842dba5070ce9c88721078c9bf106878197094e27b09728874dc316669fc6f665ad35d26ef1fac1d57532c72ce78e7cec89980416"
+url = "https://cdn.modrinth.com/data/oEUTaykr/versions/z6aW3Swm/gardentrails-neoforge-1.21.1-0.2.4.jar"

@@ -1,0 +1,12 @@
+name = "energizedfurniture-1.21.1-0.2.0"
+filename = "energizedfurniture-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "92a9b1fa4f5100dbab14b9c0bb2914260774e94deb3b0bf9d64b110513e8edfce6181d9063bbe853eccbf84d0d57e6b455cb27eff60571697b90a2385b5204fa"
+url = "https://edge.forgecdn.net/files/8612/809/energizedfurniture-1.21.1-0.2.0.jar"
+
+[update.curseforge]
+file-id = 8612809
+project-id = 1605847

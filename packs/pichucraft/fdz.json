@@ -1,0 +1,35 @@
+{
+  "formato": 1,
+  "id": "pichucraft",
+  "nombre": "PichuModPack",
+  "descripcion": "ESCRIBE AQUÍ LA DESCRIPCIÓN",
+  "icono": "icon.png",
+  "ram-minima-mb": 6144,
+  "servidor": {
+    "nombre": "PichuCraft",
+    "direccion": "TU-IP-O-DOMINIO:PUERTO",
+    "direcciones-anteriores": [],
+    "direccion-publicada": "TU-IP-O-DOMINIO:PUERTO"
+  },
+  "mundos": {
+    "politica": "primera-vez"
+  },
+  "primera-vez": [
+    "options.txt"
+  ],
+  "excluir": [
+    "config/tanshugetrees/dev/**",
+    "config/inventory-particles/cache/**"
+  ],
+  "incluir": [],
+  "oculto": true,
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "tipo": "neoforge",
+    "version": "21.1.266"
+  },
+  "notas": "Primera versión",
+  "actualizado": "2026-12-01",
+  "codigo-hash": "4858d9fd49fa3172ac974dc9485ff884338c26a55531d707ff9423d22782bb7b"
+}

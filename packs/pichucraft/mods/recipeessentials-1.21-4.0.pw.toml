@@ -1,0 +1,12 @@
+name = "recipeessentials-1.21-4.0"
+filename = "recipeessentials-1.21-4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ab074feaee72d718da7436a0026bef2dab240e436d7a6f8bbb711d4e18277ad6985f3cc45a4da7d862f54ffb2ac98e199d6f409617929a0fcbb71daa4673a492"
+url = "https://edge.forgecdn.net/files/6165/711/recipeessentials-1.21-4.0.jar"
+
+[update.curseforge]
+file-id = 6165711
+project-id = 907856

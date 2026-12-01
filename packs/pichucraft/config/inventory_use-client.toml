@@ -1,0 +1,17 @@
+#General
+[general]
+	#Allowed Values: primary, secondary, both
+	use_mouse_button = "secondary"
+
+#Graphics
+[graphics]
+	show_particles = true
+	# Default: 30
+	# Range: 10 ~ 100
+	particle_count = 30
+
+#Audio
+[audio]
+	# Default: 50
+	# Range: 0 ~ 100
+	use_sound = 50

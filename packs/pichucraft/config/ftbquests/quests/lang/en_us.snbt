@@ -1,0 +1,220 @@
+{
+	"chapter.42CF4FFEEBC01A3D.chapter_subtitle": [
+		"Herramientas y mods de calidad de vida que conviene conocer desde el inicio"
+	]
+	"chapter.42CF4FFEEBC01A3D.title": "Mods útiles"
+	"quest.006931B60C32A67A.quest_desc": [
+		"La &eCaja fuerte&r (Safe) de Supplementaries solo la puede abrir su dueño."
+		""
+		"&7Fabrica una caja fuerte.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.006931B60C32A67A.quest_subtitle": "Supplementaries"
+	"quest.006931B60C32A67A.title": "Cofres propios"
+	"quest.060E7280A428FCAB.quest_desc": [
+		"El objetivo final es derrotar a un &5Ender Dragon&r mejorado."
+		""
+		"El End está cerrado. Para abrirlo hacen falta &e12 de los 16 Ojos del End&r del portal:"
+		"- &e12 ojos&r los sueltan jefes."
+		"- &e4 ojos&r se fabrican con mods: Kaleidoscope Tavern, Create, Iron's Spells y Farmer's Delight."
+		""
+		"Nada más está bloqueado: puedes enfrentar a cualquier jefe cuando quieras, pero no será fácil."
+		""
+		"&cDificultad&r"
+		"- Cada ojo que consigues aumenta &cpermanentemente&r tu dificultad personal."
+		"- Los jefes se vuelven más fuertes con cada jugador que participa en la pelea."
+		"- Bajo tierra, cuanto más profundo, más fuertes son los monstruos."
+		""
+		"Este capítulo presenta los mods útiles. Las misiones son una guía: dan recompensas, pero no bloquean nada."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.060E7280A428FCAB.quest_subtitle": "Lee esto primero"
+	"quest.060E7280A428FCAB.title": "Bienvenida"
+	"quest.1A2D7931FD5DC0D1.quest_desc": [
+		"En la &eSmithing Table&r de Just-In-BlackSmith se fabrican armas y herramientas por partes. Cada material da estadísticas y efectos distintos."
+		""
+		"Los materiales de &cjefes&r (Black Steel, Cursium, Ignitium, etc.) dan las mejores partes, placas y gemas."
+		""
+		"Consulta los materiales en el &eBlacksmith Guide&r."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.1A2D7931FD5DC0D1.quest_subtitle": "Just-In-BlackSmith"
+	"quest.1A2D7931FD5DC0D1.title": "Herrería"
+	"quest.1EF12463BA8B10C6.quest_desc": [
+		"La &eNature's Compass&r localiza el bioma que elijas y apunta hacia él."
+		""
+		"&7Fabrica una.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.1EF12463BA8B10C6.quest_subtitle": "Nature's Compass"
+	"quest.1EF12463BA8B10C6.title": "Buscar biomas"
+	"quest.20A4E8B4100B7D50.quest_desc": [
+		"&eJade&r muestra arriba de la pantalla información del bloque o criatura que miras: nombre, mod, vida, progreso de máquinas y más."
+		""
+		"No requiere hacer nada: siempre está activo."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.20A4E8B4100B7D50.quest_subtitle": "Jade"
+	"quest.20A4E8B4100B7D50.title": "¿Qué estoy mirando?"
+	"quest.3313185C83C0A8A5.quest_desc": [
+		"El &eParaglider&r permite planear desde lugares altos. Gasta resistencia, que se recupera al tocar el suelo."
+		""
+		"&7Fabrica un paraglider.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.3313185C83C0A8A5.quest_subtitle": "Paraglider"
+	"quest.3313185C83C0A8A5.title": "Planear"
+	"quest.334AFC4D1786B5D6.quest_desc": [
+		"Los &eganchos&r permiten engancharse a bloques y trepar. Los de mejor material llegan más lejos."
+		""
+		"&7Fabrica un gancho de hierro.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.334AFC4D1786B5D6.quest_subtitle": "Grappling Hooks"
+	"quest.334AFC4D1786B5D6.title": "Gancho"
+	"quest.396DFA336763DF9C.quest_desc": [
+		"Ganas puntos de habilidad al subir de nivel."
+		""
+		"Abre el árbol con la tecla &e\"Open Skill Tree\"&r y gasta tu primer punto."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.396DFA336763DF9C.quest_subtitle": "Pufferfish's Skills"
+	"quest.396DFA336763DF9C.title": "Habilidades"
+	"quest.3C3AE353FB14628E.quest_desc": [
+		"&eDiorama&r añade minimapa y mapa completo."
+		""
+		"- Abre el mapa con la tecla &e\"Open map\"&r."
+		"- Puedes crear puntos de referencia (waypoints) desde sus teclas en Controles."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.3C3AE353FB14628E.quest_subtitle": "Diorama"
+	"quest.3C3AE353FB14628E.title": "Mapa"
+	"quest.40690375DFF70650.quest_desc": [
+		"La &eMochila&r de Backpacked se lleva en la espalda y se abre con la tecla &e\"Open Backpack\"&r."
+		""
+		"Empieza con 9 espacios. Los demás, y las bahías de aumentos, se desbloquean con &eniveles de experiencia&r desde su menú."
+		""
+		"&7Fabrica una mochila.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.40690375DFF70650.quest_subtitle": "Backpacked"
+	"quest.40690375DFF70650.title": "Mochila"
+	"quest.4B68DBA7A2BB831D.quest_desc": [
+		"&eYunque&r: no existe el límite de \"Demasiado caro\", el coste por reparaciones previas está limitado y los libros cuestan la mitad."
+		""
+		"&eMesa de encantamientos&r: los ítems quedan guardados en la mesa y se ven los encantamientos antes de elegir."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.4B68DBA7A2BB831D.quest_subtitle": "Easy Anvils / Easy Magic"
+	"quest.4B68DBA7A2BB831D.title": "Yunque y encantamientos"
+	"quest.4C8B1EB44F1EACCF.quest_desc": [
+		"Al morir queda un &ecadáver&r con tu inventario en el lugar de la muerte."
+		""
+		"Vuelve hasta él y ábrelo para recuperar tus cosas. Nadie más necesita tocar tus ítems."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.4C8B1EB44F1EACCF.quest_subtitle": "Corpse"
+	"quest.4C8B1EB44F1EACCF.title": "Si mueres"
+	"quest.55EF130A7A06FDA4.quest_desc": [
+		"Con &eInventory Use&r puedes usar algunos ítems sin sacarlos del inventario: toma un ítem con el cursor y haz clic derecho sobre otro."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.55EF130A7A06FDA4.quest_subtitle": "Inventory Use"
+	"quest.55EF130A7A06FDA4.title": "Usar desde el inventario"
+	"quest.5716C0E17CE48D0D.quest_desc": [
+		"&eEMI&r muestra todas las recetas del pack."
+		""
+		"- Pasa el cursor sobre un ítem y pulsa &eR&r para ver cómo se fabrica."
+		"- Pulsa &eU&r para ver en qué se usa."
+		"- La barra de búsqueda filtra por nombre; con &e@&r delante, por mod (ej. &7@create&r)."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.5716C0E17CE48D0D.quest_subtitle": "EMI"
+	"quest.5716C0E17CE48D0D.title": "Recetas y usos"
+	"quest.5796A670482C590E.quest_desc": [
+		"&eBoss Checklist&r muestra todos los jefes del pack, cómo invocarlos o encontrarlos, y cuáles has derrotado."
+		""
+		"Ábrelo con la tecla &e\"Open Checklist\"&r (revisa Opciones → Controles)."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.5796A670482C590E.quest_subtitle": "Boss Checklist"
+	"quest.5796A670482C590E.title": "Lista de jefes"
+	"quest.591EECF56858BF01.quest_desc": [
+		"&eAdvancedLootInfo&r añade a EMI las tablas de botín."
+		""
+		"Busca un cofre o estructura en EMI y mira sus usos para saber qué puede salir y con qué probabilidad. Sirve para decidir qué estructuras explorar."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.591EECF56858BF01.quest_subtitle": "AdvancedLootInfo"
+	"quest.591EECF56858BF01.title": "Botín de cofres"
+	"quest.5C4D928D017C4E8C.quest_desc": [
+		"El &eMartillo&r mina en área de 3×3."
+		""
+		"&7Fabrica un martillo de hierro.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.5C4D928D017C4E8C.quest_subtitle": "Just Hammers"
+	"quest.5C4D928D017C4E8C.title": "Martillo"
+	"quest.63048F1F2DE245EC.quest_desc": [
+		"Cuando dos recetas usan los mismos ingredientes, &ePolymorph&r muestra un botón junto al resultado para elegir cuál fabricar."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.63048F1F2DE245EC.quest_subtitle": "Polymorph"
+	"quest.63048F1F2DE245EC.title": "Elegir receta"
+	"quest.68E58909CCB2B416.quest_desc": [
+		"El &eTool Belt&r guarda herramientas para cambiarlas rápido."
+		""
+		"Mantén la tecla &e\"Open Tool Belt\"&r y elige la herramienta. Los cinturones de mejor material tienen más espacios."
+		""
+		"&7Fabrica un cinturón.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.68E58909CCB2B416.quest_subtitle": "Traveler Tool Belt"
+	"quest.68E58909CCB2B416.title": "Cinturón"
+	"quest.6D9336C0F9C4B930.quest_desc": [
+		"El escudo cambia en combate: si bloqueas justo antes de recibir el golpe haces un &eparry&r, que reduce o anula el daño."
+		""
+		"&7Fabrica un escudo.&r"
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.6D9336C0F9C4B930.quest_subtitle": "Shield Expansion / Shield n Parry"
+	"quest.6D9336C0F9C4B930.title": "Escudo y parry"
+	"quest.77DDE229DF88AE4D.quest_desc": [
+		"Con &eLootr&r cada jugador tiene su propio botín en los cofres de estructuras."
+		""
+		"No hace falta repartirse los cofres: cada uno abre el suyo."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.77DDE229DF88AE4D.quest_subtitle": "Lootr"
+	"quest.77DDE229DF88AE4D.title": "Botín por jugador"
+	"quest.789C1AF40CE8FCC9.quest_desc": [
+		"&eField Guide&r registra las criaturas que vas encontrando, con su información."
+		""
+		"Se fabrica la &eField Guide&r; consulta la receta en EMI."
+		""
+		"&6Las misiones se ven y se cobran en el tablero del spawn.&r"
+	]
+	"quest.789C1AF40CE8FCC9.quest_subtitle": "Field Guide"
+	"quest.789C1AF40CE8FCC9.title": "Bestiario"
+}

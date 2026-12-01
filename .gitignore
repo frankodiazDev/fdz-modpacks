@@ -1,0 +1,7 @@
+tools/.env
+tools/codigos.txt
+
+# Temporales
+__pycache__/
+*.pyc
+packs/.*.nuevo/

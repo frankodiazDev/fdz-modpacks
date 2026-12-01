@@ -1,0 +1,93 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795487452443,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/YVP6vYOYSq"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795487410349,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Kjh89iNfxT"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795487078802,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/6sM7yoapvW"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795487071534,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/a8va0hTLEq"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795487051748,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/BkrltEw2hr"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795484724814,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/9w92IbP3Gn"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ElFDZ",
+      "uniqueId": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79"
+    },
+    "time": 1795484197915,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/KhkRrvRAjR"
+    }
+  }
+]

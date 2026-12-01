@@ -1,0 +1,2500 @@
+{
+  "profession": "minecraft:toolsmith",
+  "trades": {
+    "novice": [
+      {
+        "type": "villagertradingplus:buy_item",
+        "buy": {
+          "item": "minecraft:coal",
+          "count": 30
+        },
+        "reward": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 16,
+        "villager_experience": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "villagertradingplus:sell_item",
+        "sell": {
+          "item": "minecraft:stone_axe",
+          "count": 1
+        },
+        "priceIn": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 1,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:sell_item",
+        "sell": {
+          "item": "minecraft:stone_shovel",
+          "count": 1
+        },
+        "priceIn": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 1,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:sell_item",
+        "sell": {
+          "item": "minecraft:stone_pickaxe",
+          "count": 1
+        },
+        "priceIn": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 1,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:sell_item",
+        "sell": {
+          "item": "minecraft:stone_hoe",
+          "count": 1
+        },
+        "priceIn": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 1,
+        "price_multiplier": 0.2
+      }
+    ],
+    "apprentice": [
+      {
+        "type": "villagertradingplus:buy_item",
+        "buy": {
+          "item": "minecraft:iron_ingot",
+          "count": 8
+        },
+        "reward": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "villagertradingplus:sell_item",
+        "sell": {
+          "item": "minecraft:bell",
+          "count": 1
+        },
+        "priceIn": {
+          "item": "minecraft:emerald",
+          "count": 36
+        },
+        "max_uses": 12,
+        "villager_experience": 5,
+        "price_multiplier": 0.2
+      }
+    ],
+    "journeyman": [
+      {
+        "type": "villagertradingplus:buy_item",
+        "buy": {
+          "item": "minecraft:flint",
+          "count": 60
+        },
+        "reward": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 20,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "villagertradingplus:sell_enchanted_tool",
+        "sell": {
+          "item": "minecraft:iron_axe"
+        },
+        "basePriceIn": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 3,
+        "villager_experience": 10,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:sell_enchanted_tool",
+        "sell": {
+          "item": "minecraft:iron_shovel"
+        },
+        "basePriceIn": {
+          "item": "minecraft:emerald",
+          "count": 2
+        },
+        "max_uses": 3,
+        "villager_experience": 10,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:sell_enchanted_tool",
+        "sell": {
+          "item": "minecraft:iron_pickaxe"
+        },
+        "basePriceIn": {
+          "item": "minecraft:emerald",
+          "count": 3
+        },
+        "max_uses": 3,
+        "villager_experience": 10,
+        "price_multiplier": 0.2
+      },
+      {
+        "type": "villagertradingplus:weighted_pool",
+        "pool": [
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 16
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 16
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 16
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 16
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 16
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 28
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_hoe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 40
+              },
+              "max_uses": 3,
+              "villager_experience": 10,
+              "price_multiplier": 0.2
+            }
+          }
+        ]
+      }
+    ],
+    "expert": [
+      {
+        "type": "villagertradingplus:buy_item",
+        "buy": {
+          "item": "minecraft:diamond",
+          "count": 2
+        },
+        "reward": {
+          "item": "minecraft:emerald",
+          "count": 1
+        },
+        "max_uses": 12,
+        "villager_experience": 30,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "villagertradingplus:weighted_pool",
+        "pool": [
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 22
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 22
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 22
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 22
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 22
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 34
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_axe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 46
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          }
+        ]
+      },
+      {
+        "type": "villagertradingplus:weighted_pool",
+        "pool": [
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 18
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 18
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 18
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 18
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 18
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 30
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_shovel",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 42
+              },
+              "max_uses": 3,
+              "villager_experience": 15,
+              "price_multiplier": 0.2
+            }
+          }
+        ]
+      }
+    ],
+    "master": [
+      {
+        "type": "villagertradingplus:weighted_pool",
+        "pool": [
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 24
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 24
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 24
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 24
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 900,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 24
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 389,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 36
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:efficiency",
+                    "lvl": 5
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:fortune",
+                    "lvl": 3
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          },
+          {
+            "weight": 286,
+            "trade": {
+              "type": "villagertradingplus:sell_item",
+              "sell": {
+                "item": "minecraft:iron_pickaxe",
+                "count": 1,
+                "enchantments": [
+                  {
+                    "id": "minecraft:unbreaking",
+                    "lvl": 3
+                  },
+                  {
+                    "id": "minecraft:mending",
+                    "lvl": 1
+                  },
+                  {
+                    "id": "minecraft:silk_touch",
+                    "lvl": 1
+                  }
+                ]
+              },
+              "priceIn": {
+                "item": "minecraft:emerald",
+                "count": 48
+              },
+              "max_uses": 3,
+              "villager_experience": 30,
+              "price_multiplier": 0.2
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

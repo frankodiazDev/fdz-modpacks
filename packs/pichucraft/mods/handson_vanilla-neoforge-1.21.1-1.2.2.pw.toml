@@ -1,0 +1,8 @@
+name = "handson_vanilla-neoforge-1.21.1-1.2.2"
+filename = "handson_vanilla-neoforge-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "e08d3ce29fff71aab06676042c8c139b285cf5c77dd3686c4a2f3d73b17387f28141a8b3761d49f28cd624a6970950c3d987d189648b51aa5afb9b9e06020d2f"
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/Mv03tUtK/handson_vanilla-neoforge-1.21.1-1.2.2.jar"

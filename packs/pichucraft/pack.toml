@@ -1,0 +1,12 @@
+name = "PichuModPack"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "421e05249aab3fd988497a6a620fa08de5e93b2435f09030c460b45617ab7a16"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"
