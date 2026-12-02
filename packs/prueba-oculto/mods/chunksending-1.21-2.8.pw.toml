@@ -1,0 +1,12 @@
+name = "chunksending-1.21-2.8"
+filename = "chunksending-1.21-2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "e3578a523e23f3b505b44d9f20eef443c5104ac464b2a02e3839fa7b9abf2cb2d28bdaf4e2993eff77eb5df758fd51568a5d0342cf4f449786cb7c57c84ef46a"
+url = "https://edge.forgecdn.net/files/5540/768/chunksending-1.21-2.8.jar"
+
+[update.curseforge]
+file-id = 5540768
+project-id = 831663

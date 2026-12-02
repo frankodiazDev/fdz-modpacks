@@ -1,0 +1,12 @@
+name = "chunktreefix 1.1.2"
+filename = "chunktreefix 1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "8a30cac384410c11ae69946510d221fc580e97c9b2ba87f711e3d6ed0a8ab0b2dff629b273c68372f424df6a0536b456bbee232a32a4b35e8613422f7770cc25"
+url = "https://edge.forgecdn.net/files/8402/316/chunktreefix%201.1.2.jar"
+
+[update.curseforge]
+file-id = 8402316
+project-id = 1604117

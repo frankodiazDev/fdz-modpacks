@@ -1,0 +1,8 @@
+name = "databank-1.3.2.1"
+filename = "databank-1.3.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "297467b1a293cc1ff98958d37d746ad1f04d63db44db6491a533dbd9c47ce6c6bff5205e442c0dc4c9a2e5e3ba64f8748decc6ae16e9081a861e8a4e9c6a8085"
+url = "https://cdn.modrinth.com/data/2Ct0NAxj/versions/C3xfiT2L/databank-1.3.2.1.jar"

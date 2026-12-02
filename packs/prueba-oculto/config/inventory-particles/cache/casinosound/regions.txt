@@ -1,0 +1,6 @@
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_0	0	0	8	8
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_1	8	0	8	8
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_2	16	0	8	8
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_3	24	0	8	8
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_4	32	0	8	8
+casinosound:casino_speaker	inventory_particles:casino_speaker/fallback/standard_5	40	0	8	8

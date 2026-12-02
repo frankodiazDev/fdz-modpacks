@@ -1,0 +1,12 @@
+name = "connectivity-1.21.1-7.7"
+filename = "connectivity-1.21.1-7.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "8ce920ff65bc5b648bbd998e0cffb37a0168ac65c018a41c9c2de4d133e52eb67f3c8cffac1e309d3014d0a865b687468ce9ac01e5a1364d8a59a6eb424fbaad"
+url = "https://edge.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar"
+
+[update.curseforge]
+file-id = 9008904
+project-id = 470193

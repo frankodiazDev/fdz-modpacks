@@ -1,0 +1,8 @@
+name = "inventory_use-neoforge-1.21.1-1.0.2"
+filename = "inventory_use-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "deb07d220f31364ac3371aa4587e18a890fdd91e1fbeedf11b6c2434781ead0441fc7b4d3d0eb457df4802dcc52b99e60a0721f1d31360188c806823abb5114b"
+url = "https://cdn.modrinth.com/data/NIORBwIq/versions/YGM9m1EU/inventory_use-neoforge-1.21.1-1.0.2.jar"

@@ -5,6 +5,11 @@
       "id": "pichucraft",
       "oculto": true,
       "codigo-hash": "4858d9fd49fa3172ac974dc9485ff884338c26a55531d707ff9423d22782bb7b"
+    },
+    {
+      "id": "prueba-oculto",
+      "oculto": true,
+      "codigo-hash": "86a8aaf1a37358852c59edf546966fcc337d13ec770956542bc64e0f8b562e60"
     }
   ]
 }
