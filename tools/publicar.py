@@ -48,6 +48,7 @@ PROHIBIDAS = {"saves", "screenshots", "logs", "crash-reports", "server-resource-
 LOADERS = {"neoforge": "neoforge", "forge": "forge", "fabric-loader": "fabric", "quilt-loader": "quilt"}
 USER_AGENT = "FDZModpacks-publicar/1.0"
 ALFABETO_CODIGO = "abcdefghjkmnpqrstuvwxyz23456789"  # sin letras ni números que se confundan
+ICONO_POR_DEFECTO = "icon.png"
 
 
 class Fallo(Exception):
@@ -238,7 +239,7 @@ def plantilla_fdz(id_pack: str, nombre: str) -> dict:
         "id": id_pack,
         "nombre": nombre,
         "descripcion": "",
-        "icono": "icon.png",
+        "icono": ICONO_POR_DEFECTO,
         "ram-minima-mb": 4096,
         "mundos": {"politica": "primera-vez"},
         "servidor": None,
@@ -529,6 +530,7 @@ def publicar(args, modrinth=consultar_modrinth, curseforge=consultar_curseforge,
     hoy = hoy or date.today()
     nuevo = construir_fdz(fdz, anterior, id_pack, version, minecraft, loader, loader_version, args, resultado, politica, hoy,
                           carpeta_pack)
+    resolver_icono(nuevo, carpeta_pack, resultado)
     index_toml = generar_index_toml(resultado.entradas)
     pack_toml = generar_pack_toml(nuevo["nombre"], version, minecraft, loader, loader_version, index_toml)
 
@@ -592,6 +594,24 @@ def construir_fdz(fdz, anterior, id_pack, version, minecraft, loader, loader_ver
                                "sha256": sha(resultado.mundo_zip, "sha256")}]
     nuevo["mundos"] = mundos
     return nuevo
+
+
+def resolver_icono(nuevo: dict, carpeta_pack: Path, resultado: Resultado):
+    """Solo se publica un ícono que existe en packs/<id>/: si no, el launcher lo pediría y recibiría un 404.
+
+    El ícono lo pones tú a mano en la carpeta del pack. Si "icono" está vacío pero ya hay un icon.png, se usa ese.
+    """
+    icono = (nuevo.get("icono") or "").strip() or ICONO_POR_DEFECTO
+    if es_ruta_segura(icono) and (carpeta_pack / icono).is_file():
+        nuevo["icono"] = icono
+        return
+    if nuevo.get("icono"):
+        resultado.avisos.append(f"No está packs/{carpeta_pack.name}/{icono}: el pack se publica sin ícono. "
+                                f"Copia la imagen ahí (por ejemplo el icon.png de la instancia de Prism) y vuelve a publicar.")
+    else:
+        resultado.avisos.append(f"El pack no tiene ícono. Para ponerle uno, copia una imagen a "
+                                f"packs/{carpeta_pack.name}/{ICONO_POR_DEFECTO} y vuelve a publicar.")
+    nuevo["icono"] = ""
 
 
 def construir_informe(carpeta_pack: Path, resultado: Resultado, id_pack: str, version: str, anterior, index_toml: str) -> dict:

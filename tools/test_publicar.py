@@ -391,6 +391,35 @@ class PruebasPublicar(unittest.TestCase):
             self.assertIn(clave, fdz)
         self.assertEqual(fdz["formato"], 1)
 
+    def test_sin_icono_en_la_carpeta_no_se_publica_un_icono_que_no_existe(self):
+        """El launcher pide el ícono que dice fdz.json/index.json: si el archivo no está, recibiría un 404."""
+        e = Entorno(self)
+        informe = e.publicar(args_(e.mrpack(), version="1.0.0"))
+        pack = e.raiz / "packs" / "keo"
+        self.assertFalse((pack / "icon.png").exists())
+        self.assertEqual(json.loads((pack / "fdz.json").read_text(encoding="utf-8"))["icono"], "")
+        self.assertEqual(json.loads((e.raiz / "index.json").read_text(encoding="utf-8"))["packs"][0]["icono"], "")
+        self.assertTrue(any("icon.png" in a for a in informe["avisos"]), informe["avisos"])
+
+        # Con el icon.png puesto a mano, la versión siguiente lo publica aunque "icono" haya quedado vacío.
+        (pack / "icon.png").write_bytes(b"\x89PNG imagen")
+        informe = e.publicar(args_(e.mrpack(), subir="patch"))
+        self.assertEqual((pack / "icon.png").read_bytes(), b"\x89PNG imagen")
+        self.assertEqual(json.loads((pack / "fdz.json").read_text(encoding="utf-8"))["icono"], "icon.png")
+        self.assertEqual(json.loads((e.raiz / "index.json").read_text(encoding="utf-8"))["packs"][0]["icono"], "icon.png")
+        self.assertFalse(any("ícono" in a for a in informe["avisos"]), informe["avisos"])
+
+    def test_un_icono_con_otro_nombre_que_falta_avisa_y_no_se_publica(self):
+        e = Entorno(self)
+        pack = e.raiz / "packs" / "keo"
+        pack.mkdir(parents=True)
+        fdz = publicar.plantilla_fdz("keo", "KEO")
+        fdz["icono"] = "logo.png"
+        (pack / "fdz.json").write_text(json.dumps(fdz), encoding="utf-8")
+        informe = e.publicar(args_(e.mrpack(), version="1.0.0"))
+        self.assertEqual(json.loads((pack / "fdz.json").read_text(encoding="utf-8"))["icono"], "")
+        self.assertTrue(any("logo.png" in a for a in informe["avisos"]), informe["avisos"])
+
 
 if __name__ == "__main__":
     unittest.main()
