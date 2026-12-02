@@ -1,4 +1,0 @@
-damage = true
-# Default: 1
-# Range: 1 ~ 10
-damage_per_block = 1

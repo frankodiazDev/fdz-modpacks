@@ -1,0 +1,12 @@
+name = "pichu"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ed2aece6cd5ba1fa09b043e650f4a05b2ccd5bf6d00b01ad23997d25dea09f8d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

@@ -1,8 +1,0 @@
-name = "seleafculling-neoforge-4.3.1+1.21.1"
-filename = "seleafculling-neoforge-4.3.1+1.21.1.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "c65d4ddade102d121d45f9c8f14ad88131f497bd5e0e3d51377dfbbca0ac55241f837add681e78bfe9ddb2e595fef039b3cc2dd43ff71dad622e80c1a6398fa8"
-url = "https://cdn.modrinth.com/data/xtym7fz7/versions/1rtCa73m/seleafculling-neoforge-4.3.1%2B1.21.1.jar"

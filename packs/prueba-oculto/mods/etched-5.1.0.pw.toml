@@ -1,8 +1,0 @@
-name = "etched-5.1.0"
-filename = "etched-5.1.0.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "cfbab71feeec3ea14686916349850a640d6ce51e763ac4f2486ed2cacd8c8042c9e457a51b0822fc7c05268370edbf59a322950cd37fbd1cb55c3b2575c3e4b9"
-url = "https://cdn.modrinth.com/data/zi3Fnfmc/versions/h6eJfwiW/etched-5.1.0.jar"

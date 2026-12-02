@@ -1,8 +1,0 @@
-name = "rsls-neoforge-1.1.18"
-filename = "rsls-neoforge-1.1.18.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "a654dfefdaca4a235e83751e8deabd3ef34b2a891bc1864de5896d7703da6e85faa4c671488a0dacde8de07ed921f55bf3bbcaea1160b31c2d25a584924198a6"
-url = "https://cdn.modrinth.com/data/SKW62Pht/versions/GuMYbmfF/rsls-neoforge-1.1.18.jar"

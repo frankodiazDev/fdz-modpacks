@@ -1,8 +1,0 @@
-name = "gnetum-3.3.7"
-filename = "gnetum-3.3.7.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "15b8007782283b429662e0b4397b6827da5ffde536ab83efbf1fa578bf087968fef6bd0174c76468d955f8782b164f5c04e1becc22dd6012db52c9ce9f376d43"
-url = "https://cdn.modrinth.com/data/7MoE34WK/versions/3WifnKNy/gnetum-3.3.7.jar"

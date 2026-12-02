@@ -1,8 +1,0 @@
-name = "fwa+1.21.1-neoforge-1.3.8"
-filename = "fwa+1.21.1-neoforge-1.3.8.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "68e10e65f3ce4312b34c19cae3f72a1d82a16edfbba88cbd6e0f890434f7f7f2628774773ed38bb62cac8ff92d593716fb0906558ed2e9079a7bd08867f34461"
-url = "https://cdn.modrinth.com/data/IAzUFvS6/versions/o7bsv488/fwa%2B1.21.1-neoforge-1.3.8.jar"

@@ -1,8 +1,0 @@
-name = "esquissemod-0.4.2-1.21.1-21.1.230"
-filename = "esquissemod-0.4.2-1.21.1-21.1.230.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "fd345569e338427da9347e19fd7daa41b660e0229e77187fdb4851486077c2f1eccfc5f53b1e2b38de3c6447d40f588841efceeb44c22fc05579849c95dc2ce8"
-url = "https://cdn.modrinth.com/data/zBH4ocoE/versions/16ig4jTD/esquissemod-0.4.2-1.21.1-21.1.230.jar"

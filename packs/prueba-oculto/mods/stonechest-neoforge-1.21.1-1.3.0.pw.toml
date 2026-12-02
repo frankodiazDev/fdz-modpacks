@@ -1,8 +1,0 @@
-name = "stonechest-neoforge-1.21.1-1.3.0"
-filename = "stonechest-neoforge-1.21.1-1.3.0.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "a0d35462bcc333b6fddf9613f6f9e1aaa9f8269919300ebc9b6e895784fae549a15cdcc94c11ceaaba3069c9ba8587f8fc09213edd068f18bec0a5495d33f941"
-url = "https://cdn.modrinth.com/data/Q4Ryr1WL/versions/QWf1AQfv/stonechest-neoforge-1.21.1-1.3.0.jar"

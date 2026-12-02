@@ -1,0 +1,25 @@
+{
+  "formato": 1,
+  "id": "default",
+  "nombre": "pichu",
+  "descripcion": "",
+  "icono": "",
+  "ram-minima-mb": 4096,
+  "mundos": {
+    "politica": "primera-vez"
+  },
+  "primera-vez": [
+    "options.txt"
+  ],
+  "excluir": [],
+  "incluir": [],
+  "oculto": false,
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "tipo": "neoforge",
+    "version": "21.1.266"
+  },
+  "notas": "Version de prueba",
+  "actualizado": "2026-12-02"
+}

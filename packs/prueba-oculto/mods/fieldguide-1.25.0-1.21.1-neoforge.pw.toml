@@ -1,8 +1,0 @@
-name = "fieldguide-1.25.0+1.21.1-neoforge"
-filename = "fieldguide-1.25.0+1.21.1-neoforge.jar"
-side = "both"
-
-[download]
-hash-format = "sha512"
-hash = "9788bc6554f1399434341300efeef4aa2c52808f836e35f7b3b115cf07b9248cca1af86b5b1c08ed72e652a5ebd49fbd5c4529a9be82370df1973b3f076fcacc"
-url = "https://cdn.modrinth.com/data/72RRCWM6/versions/HW9464f7/fieldguide-1.25.0%2B1.21.1-neoforge.jar"
