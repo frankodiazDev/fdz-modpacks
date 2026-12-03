@@ -618,7 +618,7 @@ hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "5e498c447620c43af8d575405bfbe6b63d6645a6cc82f1db99030d17d1cd3a5c"
+hash = "a025770d3f1d3738bdb4fae4691de15313373a313832abd1620c7be431ec1d05"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
@@ -1210,7 +1210,7 @@ hash = "a541f3b5e9e57ac2c2238fc96dc5c7c83546825d0ebbdb98e4e311a0b9517aeb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "654e79c2767f7ae176dbbc6189a1f8583f090303e789a7bb21c942ed1c51e984"
+hash = "c61ebb24f5e02ca9b5022297a3c6c5344e5a199c39b0aa8a7f992311e4963d13"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -1266,7 +1266,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3d2e53b47aa16d224a70146e05629adfec46aeff3dbb3330c73e2cd7a991b708"
+hash = "6e25c8f304cd69da4dbe5a3b0c5bf739ea0b4363db9bf5daff8de31c1ff6341f"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -1386,7 +1386,7 @@ hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "3c85861c63158125ee88f78fe45af32c3e137fbb591c370919162a73ad768989"
+hash = "4d87349519d583531bb815bc21cd59254a45afda1c768627d5db88c83fd82382"
 
 [[files]]
 file = "config/limitedchunks.json"
@@ -1658,11 +1658,11 @@ hash = "05ba30503f841754cf91345b7effb275d8914192b48bf12050e0c853de16f0a5"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "2d6056c3343c8af831640416d41cc591086684e29be8e480a712243e2a240f22"
+hash = "58463a7da41be93df5b651e881d9da9c2bda09a61c6653965873b88fde75d8c1"
 
 [[files]]
 file = "config/RuOK.toml"
-hash = "b00507f25db95dacb2f3967ab425d4dee1bcdb0c84936e80607f707074d9cf43"
+hash = "a8252f9142cc83762a888384d4c7c296bee745e3da4dc7da534116b1536920d9"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -2311,11 +2311,6 @@ hash = "0cceaf72e5fcc2bf712a12bf08e6e03d8c99a9938f374ce8927ec27b01a51aa2"
 metafile = true
 
 [[files]]
-file = "mods/copycats-3.0.11-mc.1.21.1-neoforge.pw.toml"
-hash = "bce673834ec5dee1a191c5bbff3c6ba4a139a9a679450557351c6abf0dae4a71"
-metafile = true
-
-[[files]]
 file = "mods/corpse-neoforge-1.21.1-1.1.22.pw.toml"
 hash = "6fb0356c46a3ae756f6e0194c063068a28d381ab966498a51c7e0e033190b931"
 metafile = true
@@ -2373,11 +2368,6 @@ metafile = true
 [[files]]
 file = "mods/createbetterfps-1.21.1-1.1.5.pw.toml"
 hash = "f4f4258bf1d4ef96842ad2e37cf96fc1b167ee42a6142d3a95cd42064126580b"
-metafile = true
-
-[[files]]
-file = "mods/createdeco-2.1.3.pw.toml"
-hash = "f76a9bb2ab9c8b9097d385b29e630573e7bf791f0bcdc00ae92ab302fca86e6f"
 metafile = true
 
 [[files]]
@@ -2631,11 +2621,6 @@ hash = "f991ca87ce978b88aa8186567a54f3979c95989d848b4116d8cd0a151b14f804"
 metafile = true
 
 [[files]]
-file = "mods/gardentrails-neoforge-1.21.1-0.2.4.pw.toml"
-hash = "9a1323604ef644dfdaad336e12af827a2811bd7d189dab2f8653777406ecf2b9"
-metafile = true
-
-[[files]]
 file = "mods/geckolib-neoforge-1.21.1-4.9.3.pw.toml"
 hash = "a24a15a64ff6dc1c08ddd5a1bd3659790bba19ff89b6d6ff5637a26ce07ffd17"
 metafile = true
@@ -2773,11 +2758,6 @@ metafile = true
 [[files]]
 file = "mods/jade-1.21.1-neoforge-15.10.6.pw.toml"
 hash = "45ba048e3309a502bb19ca894f91daad0b510de4a8586dde248b9cc80319eec3"
-metafile = true
-
-[[files]]
-file = "mods/just-hammers-neoforge-21.1.4.pw.toml"
-hash = "6b9e4cfb2fcf87cc6c275926b8f763d439da6f2668fc1c6d511f8a32a0efaf99"
 metafile = true
 
 [[files]]
@@ -3216,11 +3196,6 @@ hash = "57374d32053b655d2eb366fecd699f119881017238a0851d906204d8ce4dfa5a"
 metafile = true
 
 [[files]]
-file = "mods/structurecredits-1.21.1-3.0.pw.toml"
-hash = "263de3da562b9541040903b3ae4479ada26b28dfc6442ed5681899ecd1b78106"
-metafile = true
-
-[[files]]
 file = "mods/structureessentials-1.21.1-5.1.pw.toml"
 hash = "a1a12aa1d3bd3d573ccc12bb2f3f97429cf62a7891bc1186eabfdeea788282cd"
 metafile = true
@@ -3308,11 +3283,6 @@ metafile = true
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2-1.21.1-neoforge.pw.toml"
 hash = "7db9bd23ad33802ab119385e3c9904142d245cd968328bad3b89ca5537441d92"
-metafile = true
-
-[[files]]
-file = "mods/yo_hooks-neoforge-5.4.0-1.21.1.pw.toml"
-hash = "26f27c7825abff91b94db7ee9b9a0fd1d43921f6c73192900ab3f2457e816d32"
 metafile = true
 
 [[files]]

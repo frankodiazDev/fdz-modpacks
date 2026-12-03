@@ -3,7 +3,7 @@
   "id": "default",
   "nombre": "pichu",
   "descripcion": "",
-  "icono": "",
+  "icono": "icon.png",
   "ram-minima-mb": 4096,
   "mundos": {
     "politica": "primera-vez"
@@ -14,12 +14,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Version de prueba",
+  "notas": "Se quitaron Copycats+, Create Deco, Garden Trails, Just Hammers, Structure Credits y Yo Hooks. Ajustes de configuracion.",
   "actualizado": "2026-12-02"
 }
