@@ -3061,8 +3061,8 @@ hash = "e4d310685e2afece1191d6aa60e23bc20deaf96416e8bc7383e3b2bd6494434c"
 metafile = true
 
 [[files]]
-file = "mods/quick-skin---neoforge---1.21.1-4.2.0.pw.toml"
-hash = "566b9a2a226b6a1facb70a299711693c5495a4d2e69136a9cef9ee5b6a85a089"
+file = "mods/quick-skin---neoforge---1.21.1-5.0.2.pw.toml"
+hash = "00da37230e4036f0ae098391b0bde02f2bdcaf7570c1738d8794b795f70dfd97"
 metafile = true
 
 [[files]]

@@ -6,14 +6,14 @@
       "nombre": "pichu",
       "descripcion": "",
       "icono": "icon.png",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minecraft": "1.21.1",
       "loader": {
         "tipo": "neoforge",
         "version": "21.1.266"
       },
       "actualizado": "2026-12-02",
-      "notas": "Se quitaron Copycats+, Create Deco, Garden Trails, Just Hammers, Structure Credits y Yo Hooks. Ajustes de configuracion."
+      "notas": "Quick Skin actualizado a 5.0.2. RAM recomendada de 6 GB. Tus cambios en las configuraciones ya no se pierden al actualizar."
     },
     {
       "id": "pichucraft",
