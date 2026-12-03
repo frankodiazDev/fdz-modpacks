@@ -9,6 +9,12 @@
   "mundos": {
     "politica": "primera-vez"
   },
+  "servidor": {
+    "nombre": "PichuCraft",
+    "direccion": "pichucraft.fdzuniga.cl",
+    "direcciones-anteriores": [],
+    "direccion-publicada": "pichucraft.fdzuniga.cl"
+  },
   "primera-vez": [
     "options.txt"
   ],
@@ -16,12 +22,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Quick Skin actualizado a 5.0.2. RAM recomendada de 6 GB. Tus cambios en las configuraciones ya no se pierden al actualizar.",
+  "notas": "Se agrega el servidor PichuCraft (pichucraft.fdzuniga.cl) a la lista de multijugador.",
   "actualizado": "2026-12-02"
 }
