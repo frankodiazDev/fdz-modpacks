@@ -22,12 +22,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Se agrega el servidor PichuCraft (pichucraft.fdzuniga.cl) a la lista de multijugador.",
-  "actualizado": "2026-12-02"
+  "notas": "Se agrega Grappling Hook Mod: Skybound (gancho para moverse).",
+  "actualizado": "2026-12-03"
 }

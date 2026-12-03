@@ -2641,6 +2641,11 @@ hash = "62ce8adf4326059c52acad770cd50c82418c1ff2e0726aeaf6c870c2e89022ea"
 metafile = true
 
 [[files]]
+file = "mods/grapplemod-1.1-1.21.1.neoforge.pw.toml"
+hash = "36db96d8a99e08c4a38d567041a700db3c9235b7f2a3d2b45eaac9739968bedc"
+metafile = true
+
+[[files]]
 file = "mods/grim-kingdoms-lost-structures-ruins-vanilla-edition-2.0.0.pw.toml"
 hash = "8f955658522946a4c10fd7f8b86006922889b57d8ba1da096bb7a44ee56a8d39"
 metafile = true
