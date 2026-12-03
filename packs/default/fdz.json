@@ -4,7 +4,7 @@
   "nombre": "pichu",
   "descripcion": "",
   "icono": "icon.png",
-  "ram-minima-mb": 4096,
+  "ram-minima-mb": 6144,
   "mundos": {
     "politica": "primera-vez"
   },
