@@ -13,7 +13,25 @@
     "rain_splash": true,
     "block_break": true,
     "block_breaking": true,
-    "other": {}
+    "other": {
+      "atmospherics:cave_fog": true,
+      "atmospherics:deep_dark_fog": true,
+      "atmospherics:desert_dust": false,
+      "atmospherics:desert_dust_ground": false,
+      "atmospherics:desert_sandstorm": false,
+      "atmospherics:desert_sandstorm_feet": false,
+      "atmospherics:desert_sandstorm_ground": false,
+      "atmospherics:desert_sandstorm_haze": false,
+      "atmospherics:desert_sandstorm_surface": false,
+      "atmospherics:fog": false,
+      "atmospherics:forest_fog": false,
+      "atmospherics:pale_fog": false,
+      "atmospherics:plains_fog": false,
+      "atmospherics:rain_fog": false,
+      "atmospherics:strong_wind_streak": false,
+      "atmospherics:swamp_fog": false,
+      "atmospherics:wind_streak": false
+    }
   },
   "detail_settings": {
     "sky": true,
@@ -26,11 +44,11 @@
   },
   "render_settings": {
     "fog_settings": {
-      "advanced": false,
+      "advanced": true,
       "multi_dimension_fog_control": false,
       "atmospheric": {
-        "distance_chunks": 0,
-        "start_percent": 100,
+        "distance_chunks": -1,
+        "start_percent": 50,
         "shape_mode": "VANILLA",
         "cloud_fog_percent": 100
       },

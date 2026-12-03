@@ -339,7 +339,7 @@
 			}]
 			tasks: [{
 				id: "50B6F426137781D5"
-				item: { count: 1, id: "yo_hooks:iron_grappling_hook" }
+				item: { components: { "ftbquests:missing_item": "yo_hooks:iron_grappling_hook" }, count: 1, id: "ftbquests:missing_item" }
 				only_from_crafting: true
 				type: "item"
 			}]
@@ -366,7 +366,7 @@
 			]
 			tasks: [{
 				id: "5D7BDD849504DBA3"
-				item: { count: 1, id: "justhammers:iron_hammer" }
+				item: { components: { "ftbquests:missing_item": "justhammers:iron_hammer" }, count: 1, id: "ftbquests:missing_item" }
 				only_from_crafting: true
 				type: "item"
 			}]

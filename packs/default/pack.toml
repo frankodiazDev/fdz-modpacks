@@ -1,11 +1,11 @@
 name = "pichu"
-version = "1.0.4"
+version = "1.0.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e7494ef48368dafe78f51a659885fc9410dcba010754bb3e417c5352250e2af1"
+hash = "3a70690efcacef59b7c87610e380036675fdcb5d19e49bbc43b708ed55d96c2c"
 
 [versions]
 minecraft = "1.21.1"
