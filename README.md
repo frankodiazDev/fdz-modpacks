@@ -86,30 +86,44 @@ mínima, servidor...) y pon un `icon.png` en la carpeta del pack.
   "nombre": "KEO",
   "descripcion": "Texto corto que se ve en la ficha.",
   "icono": "icon.png",
-  "ram-minima-mb": 6144,
+  "ram-minima-mb": 4096,
+  "ram-recomendada-mb": 6144,
   "mundos": { "politica": "primera-vez" },
   "servidor": { "nombre": "Servidor KEO", "direccion": "play.ejemplo.com" },
   "primera-vez": ["options.txt", "config/xaero/**"],
+  "forzar": ["kubejs/**"],
   "excluir": ["config/tanshugetrees/dev/**", "config/inventory-particles/cache/**"],
   "incluir": [],
   "oculto": false
 }
 ```
 
-* **Los editas tú**: `nombre`, `descripcion`, `icono`, `ram-minima-mb`, `mundos.politica`, `servidor`, `primera-vez`,
-  `excluir`, `incluir`, `oculto`.
+* **Los editas tú**: `nombre`, `descripcion`, `icono`, `ram-minima-mb`, `ram-recomendada-mb`, `mundos.politica`,
+  `servidor`, `primera-vez`, `forzar`, `excluir`, `incluir`, `oculto`.
 * **Los pone el comando** (no los toques): `version`, `minecraft`, `loader`, `notas`, `actualizado`,
   `mundos.archivos`, `servidor.direcciones-anteriores` y `servidor.direccion-publicada`, `codigo-hash`.
+* **Qué pasa con las configs al actualizar.** Por defecto, cada archivo del pack (configs, `kubejs`, `defaultconfigs`...)
+  **respeta los cambios del jugador**: si el jugador no lo tocó, le llega tu versión nueva; si lo cambió, se queda con
+  la suya (el log del juego lo avisa). Si lo borra, vuelve el tuyo. Ojo: es por archivo completo, no por opción: si el
+  jugador cambió una línea de un archivo, no le llegan tus cambios a ese archivo.
+* `forzar`: archivos que **siempre** quedan como en el pack, aunque el jugador los cambie. Úsalo para lo que tiene que
+  coincidir con el servidor (por ejemplo `kubejs/**`). Los mods (`mods/`) siempre están forzados.
 * `primera-vez`: archivos que se instalan **solo la primera vez**. Si el archivo ya existe en el PC del jugador no se
   pisa, y si lo quitas del pack no se borra. Por defecto `options.txt`; agrega los configs de cliente (minimapa...).
-  Los configs que tú sigues ajustando **no** van aquí.
+  Los configs que tú sigues ajustando **no** van aquí: con lo de arriba ya no hace falta.
 * `excluir` e `incluir`: patrones (`*` no cruza carpetas, `**` sí). Con `incluir` agregas otra carpeta o archivo de
   la raíz del juego (por ejemplo `"resourcepacks"`). Nunca pasan `saves`, `screenshots`, `logs`, `crash-reports` ni `servers.dat`.
 * `servidor`: se agrega a la lista de multijugador. Si cambias `direccion`, el comando guarda la anterior en
   `direcciones-anteriores` y a los jugadores se les actualiza sola la entrada, sin perder sus otros servidores.
   Lo más cómodo a largo plazo es usar un dominio, para que la IP pueda cambiar sin tocar nada.
-* RAM: el launcher usa lo mismo que usaría por defecto en el PC del jugador, pero nunca menos que `ram-minima-mb`.
-  El jugador puede cambiarla, siempre entre ese mínimo y la RAM de su PC.
+* RAM:
+  * `ram-recomendada-mb`: la RAM que se le pone a cada jugador. **Si la cambias y publicas, les cambia a todos**, salvo a
+    quien eligió la suya en el launcher. Nunca pasa del 75% de la RAM del PC del jugador. Si no la pones, se usa la que
+    el launcher usaría por defecto (4 GB en la mayoría de PCs).
+  * `ram-minima-mb`: el piso. Nadie juega con menos, ni siquiera quien eligió la suya.
+  * El jugador puede elegir otra en el launcher (entre el mínimo y la RAM de su PC); con **Usar la recomendada** vuelve
+    a la tuya.
+  * Como todo lo de `fdz.json`, un cambio de RAM llega **solo al publicar una versión nueva** (`--subir patch`).
 
 ## Mundos
 

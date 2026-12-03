@@ -244,6 +244,7 @@ def plantilla_fdz(id_pack: str, nombre: str) -> dict:
         "mundos": {"politica": "primera-vez"},
         "servidor": None,
         "primera-vez": ["options.txt"],
+        "forzar": [],
         "excluir": [],
         "incluir": [],
         "oculto": False,
@@ -281,6 +282,7 @@ class Entrada:
     datos: bytes
     preserve: bool = False
     metafile: bool = False
+    force: bool = False  # siempre queda como en el pack, aunque el jugador lo cambie
 
 
 @dataclass
@@ -375,7 +377,7 @@ def procesar_mods(zip_: zipfile.ZipFile, indice: dict, resultado: Resultado, cla
             archivo_cf = encontrados.get(huellas[nombre_archivo])
             if archivo_cf is None:
                 # No está en ninguna plataforma: es un mod propio y va como archivo.
-                resultado.entradas.append(Entrada(f"mods/{nombre_archivo}", datos))
+                resultado.entradas.append(Entrada(f"mods/{nombre_archivo}", datos, force=True))
                 resultado.propios.append((f"mods/{nombre_archivo}", len(datos)))
                 continue
             url = archivo_cf.get("downloadUrl")
@@ -398,6 +400,7 @@ def copiar_configuracion(zip_: zipfile.ZipFile, fdz: dict, resultado: Resultado)
     permitidos_archivos = set(ARCHIVOS_PERMITIDOS) | {x for x in fdz.get("incluir", []) if "." in x}
     excluir = fdz.get("excluir", [])
     primera_vez = fdz.get("primera-vez", ["options.txt"])
+    forzar = fdz.get("forzar", [])
     archivos = {}
     for nombre in zip_.namelist():
         if nombre.endswith("/"):
@@ -423,7 +426,12 @@ def copiar_configuracion(zip_: zipfile.ZipFile, fdz: dict, resultado: Resultado)
                         f"\"excluir\" en fdz.json o súbelo por otro medio.")
         if len(datos) > AVISO_GITHUB:
             resultado.avisos.append(f"{ruta} pesa {tamano_legible(len(datos))} (GitHub avisa desde 50 MiB).")
-        resultado.entradas.append(Entrada(ruta, datos, preserve=coincide(ruta, primera_vez)))
+        preserve = coincide(ruta, primera_vez)
+        force = coincide(ruta, forzar)
+        if preserve and force:
+            resultado.avisos.append(f'{ruta} está en "primera-vez" y en "forzar": queda como "primera-vez".')
+            force = False
+        resultado.entradas.append(Entrada(ruta, datos, preserve=preserve, force=force))
 
 
 def comprimir_mundo(carpeta: Path):
@@ -461,6 +469,8 @@ def generar_index_toml(entradas: list) -> str:
             texto += "metafile = true\n"
         if e.preserve:
             texto += "preserve = true\n"
+        if e.force:
+            texto += "force = true\n"
     return texto
 
 
@@ -509,6 +519,8 @@ def publicar(args, modrinth=consultar_modrinth, curseforge=consultar_curseforge,
     if anterior and anterior.get("version") == version:
         raise Fallo(f"La versión {version} ya está publicada. Usa otra (o --subir).")
 
+    validar_ram(fdz)
+
     clave_cf = os.environ.get("CURSEFORGE_API_KEY") or cargar_env(raiz / "tools" / ".env").get("CURSEFORGE_API_KEY")
 
     resultado = Resultado()
@@ -555,6 +567,16 @@ def publicar(args, modrinth=consultar_modrinth, curseforge=consultar_curseforge,
     escribir_pack(raiz, packs, carpeta_pack, resultado, nuevo, pack_toml, index_toml, indice_json, codigo_nuevo)
     informe["escrito"] = True
     return informe
+
+
+def validar_ram(fdz: dict):
+    minima = fdz.get("ram-minima-mb", 0)
+    recomendada = fdz.get("ram-recomendada-mb", 0)
+    for nombre, valor in (("ram-minima-mb", minima), ("ram-recomendada-mb", recomendada)):
+        if not isinstance(valor, int) or isinstance(valor, bool) or not 0 <= valor <= 1024 * 1024:
+            raise Fallo(f'"{nombre}" en fdz.json tiene que ser un número de MB (por ejemplo 6144).')
+    if recomendada and recomendada < minima:
+        raise Fallo(f'"ram-recomendada-mb" ({recomendada}) no puede ser menor que "ram-minima-mb" ({minima}).')
 
 
 def construir_fdz(fdz, anterior, id_pack, version, minecraft, loader, loader_version, args, resultado, politica, hoy, carpeta_pack):

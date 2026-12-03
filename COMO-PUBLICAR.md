@@ -22,10 +22,19 @@ Para tu documentación. Arma el pack en Prism como siempre; esto es todo lo que 
 
 ## Lo que se hace una sola vez por pack
 
-* Edita `packs/<id>/fdz.json`: `descripcion`, `ram-minima-mb`, `servidor`, `primera-vez` (configs de cliente que no se
-  deben pisar, como el minimapa) y `excluir` (carpetas generadas por mods dentro de `config`).
+* Edita `packs/<id>/fdz.json`: `descripcion`, `ram-minima-mb`, `ram-recomendada-mb`, `servidor`, `primera-vez` (configs
+  de cliente que no se deben pisar, como el minimapa), `forzar` (archivos que siempre deben quedar como los tuyos, como
+  `kubejs/**`) y `excluir` (carpetas generadas por mods dentro de `config`).
 * Pon un `icon.png` en `packs/<id>/`.
 * Opcional: `packs/<id>/news.json` con las noticias del pack.
+
+## Configs y RAM: qué le llega al jugador
+
+* **Configs**: si el jugador no tocó un archivo, le llega tu cambio. Si lo cambió, se queda con el suyo. Lo que está en
+  `forzar` (y los mods) siempre queda como el tuyo.
+* **RAM**: cambia `ram-recomendada-mb` en `fdz.json` y publica una versión nueva: les cambia a todos los que no eligieron
+  su propia RAM en el launcher.
+* Cualquier cambio en `fdz.json` llega **solo al publicar una versión nueva**.
 
 ## Si algo no sale
 

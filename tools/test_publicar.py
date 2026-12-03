@@ -175,6 +175,10 @@ class PruebasPublicar(unittest.TestCase):
             self.assertNotIn(no, entradas, no)
         self.assertTrue(entradas["options.txt"].get("preserve"))  # "solo la primera vez"
         self.assertFalse(entradas["config/a.toml"].get("preserve", False))
+        # los mods propios siempre quedan como en el pack; las configs respetan los cambios del jugador
+        self.assertTrue(entradas["mods/propio.jar"].get("force"))
+        self.assertFalse(entradas["config/a.toml"].get("force", False))
+        self.assertFalse(entradas["options.txt"].get("force", False))
 
         # --- mods: Modrinth y CurseForge solo como enlace; el propio como archivo; el de solo servidor no va
         self.assertEqual(informe["mods_modrinth"], 2)  # accents (de files[]) + el resuelto por hash
@@ -276,6 +280,43 @@ class PruebasPublicar(unittest.TestCase):
         self.assertTrue((pack / "news.json").exists() and (pack / "icon.png").exists())  # se conservan
         self.assertFalse((pack / "config" / "xaero" / "minimap.txt").exists())  # "excluir" se aplica
         self.assertTrue((pack / "config" / "a.toml").exists())
+
+    def test_forzar_marca_los_archivos_que_el_jugador_no_puede_cambiar(self):
+        e = Entorno(self)
+        mrpack = e.mrpack()
+        e.publicar(args_(mrpack, version="1.0.0"))
+        ruta = e.raiz / "packs" / "keo" / "fdz.json"
+        fdz = json.loads(ruta.read_text(encoding="utf-8"))
+        fdz["forzar"] = ["kubejs/**", "options.txt"]
+        ruta.write_text(json.dumps(fdz), encoding="utf-8")
+
+        informe = e.publicar(args_(mrpack, version="1.1.0"))
+        index = tomllib.loads((e.raiz / "packs" / "keo" / "index.toml").read_text(encoding="utf-8"))
+        entradas = {f["file"]: f for f in index["files"]}
+        self.assertTrue(entradas["kubejs/script.js"].get("force"))
+        self.assertFalse(entradas["config/a.toml"].get("force", False))
+        # options.txt también está en "primera-vez": gana "primera-vez" y se avisa
+        self.assertTrue(entradas["options.txt"].get("preserve"))
+        self.assertFalse(entradas["options.txt"].get("force", False))
+        self.assertTrue(any("options.txt" in a for a in informe["avisos"]))
+
+    def test_ram_recomendada(self):
+        e = Entorno(self)
+        mrpack = e.mrpack()
+        e.publicar(args_(mrpack, version="1.0.0"))
+        ruta = e.raiz / "packs" / "keo" / "fdz.json"
+        fdz = json.loads(ruta.read_text(encoding="utf-8"))
+
+        fdz.update({"ram-minima-mb": 4096, "ram-recomendada-mb": 8192})
+        ruta.write_text(json.dumps(fdz), encoding="utf-8")
+        e.publicar(args_(mrpack, version="1.1.0"))
+        self.assertEqual(json.loads(ruta.read_text(encoding="utf-8"))["ram-recomendada-mb"], 8192)
+
+        for malo in (2048, "8192", -1, True):  # menor que la mínima, texto, negativa, booleano
+            fdz["ram-recomendada-mb"] = malo
+            ruta.write_text(json.dumps(fdz), encoding="utf-8")
+            with self.assertRaises(publicar.Fallo, msg=repr(malo)):
+                e.publicar(args_(mrpack, version="1.2.0"))
 
     def test_informe_de_cambios(self):
         e = Entorno(self)
