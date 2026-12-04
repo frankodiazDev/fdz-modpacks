@@ -42,10 +42,17 @@ ClientEvents.tick(event => {
 // Clic derecho en el tablero del spawn: se cancela aquí y se le avisa al servidor por MISIONES_CLIC.
 // En un servidor, la protección del spawn descarta el clic normal de quien no es operador antes de que llegue a los
 // scripts; este aviso no pasa por ahí. El servidor valida todo de nuevo (server_scripts/tablero_misiones.js).
-// Con Shift, fuera del Overworld o lejos del spawn, el Rótulo funciona normal.
+// Con Shift, fuera del Overworld o lejos de la casa de misiones (el spawn, o la que puso /MisionHouse), el Rótulo funciona normal.
 const MISIONES_CLIC = 'fdz_clic_tablero' // igual que en server_scripts/tablero_misiones.js
 const MISIONES_TABLERO = 'supplementaries:notice_board'
-const MISIONES_RADIO = 48 // igual que en server_scripts/tablero_misiones.js
+const MISIONES_RADIO = 16 // igual que en server_scripts/tablero_misiones.js
+const MISIONES_CASA = 'fdz_casa_misiones' // igual que en server_scripts/tablero_misiones.js
+
+// Casa de misiones que manda el servidor al entrar y cuando un operador usa /MisionHouse. Sin casa guardada, el spawn.
+let misionesCasa = null
+NetworkEvents.dataReceived(MISIONES_CASA, event => {
+  misionesCasa = event.data.getBoolean('guardada') ? { x: event.data.getInt('x'), z: event.data.getInt('z') } : null
+})
 
 const RightClickBlock = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$RightClickBlock')
 const InteractionResult = Java.loadClass('net.minecraft.world.InteractionResult')
@@ -60,9 +67,11 @@ NativeEvents.onEvent(RightClickBlock, event => {
     if (String(level.dimension) !== 'minecraft:overworld') return
     let pos = event.getPos()
     if (String(level.getBlock(pos).id) !== MISIONES_TABLERO) return
-    let spawn = level.getSharedSpawnPos()
-    let dx = pos.getX() - spawn.getX()
-    let dz = pos.getZ() - spawn.getZ()
+    let cx, cz
+    if (misionesCasa) { cx = misionesCasa.x; cz = misionesCasa.z }
+    else { let spawn = level.getSharedSpawnPos(); cx = spawn.getX(); cz = spawn.getZ() }
+    let dx = pos.getX() - cx
+    let dz = pos.getZ() - cz
     if (dx * dx + dz * dz > MISIONES_RADIO * MISIONES_RADIO) return
 
     player.sendData(MISIONES_CLIC, { x: pos.getX(), y: pos.getY(), z: pos.getZ() })
@@ -88,6 +97,6 @@ NativeEvents.onEvent(ScreenOpening, event => {
     }
 
     event.setCanceled(true)
-    player.displayClientMessage(Text.gold('Las misiones se ven en el tablero del spawn.'), true)
+    player.displayClientMessage(Text.gold('Las misiones se ven en el tablero de misiones.'), true)
   } catch (e) { console.warn('misiones_spawn (pantalla): ' + e) }
 })

@@ -22,12 +22,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Misiones nuevas (Parry, Mochila, Pinturas, Costura, Muebles, Herrería, Pastel), nueva distribución y mejores recompensas; arreglo del tablero de misiones; los Ojos de Ender comunes ya no abren el portal del End",
+  "notas": "Comando /MisionHouse para que los operadores muevan la casa de misiones; el tablero funciona a 16 bloques de ella",
   "actualizado": "2026-12-04"
 }

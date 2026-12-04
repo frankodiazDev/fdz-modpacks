@@ -1934,7 +1934,7 @@ hash = "203047abd117e69edc7001dcda6e842b726d62061efd3468d46fe19bf64f3281"
 
 [[files]]
 file = "kubejs/client_scripts/misiones_spawn.js"
-hash = "2a358c930afe3b033b886699b5d4069824c904509ece633759df4a832a4cfc0b"
+hash = "3c5d1892d49d1a7fdca9175875bbabeaf1696c733e28e89694c3f6b632ed78af"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -2114,7 +2114,7 @@ hash = "d48c15a11a2dfdf0e842dc0df5ee74ea097a4b6e57de55b772dd526c2ef53afa"
 
 [[files]]
 file = "kubejs/server_scripts/tablero_misiones.js"
-hash = "716941bb093f8586141284be6c55f3d124012fd470f0cb10cd179c4a425d5dda"
+hash = "869f209522c3fd2955cdcadefd41a2fcee07a9c3390bbe0d4d626a57de5841fe"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
