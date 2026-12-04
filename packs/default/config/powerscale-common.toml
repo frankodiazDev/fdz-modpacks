@@ -159,7 +159,7 @@ detailed_logging = false
 		# Range: > 0
 		time_until_idle = 120
 		#Notify a player when they become idle
-		send_idle_notification = true
+		send_idle_notification = false
 
 	[notifications.attribute_changes]
 		#Send a message to players if their attributes change after dying

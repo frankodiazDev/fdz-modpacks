@@ -56,8 +56,7 @@ function creditEye(player, eye) {
   if (eyes.getBoolean(eye)) return
   eyes.putBoolean(eye, true)
   data.put('pack_eyes', eyes)
-  player.server.runCommandSilent(`ps_difficulty add ${player.username} ${EYE_DIFFICULTY}`)
-  player.tell(Text.literal(`El mundo se vuelve más peligroso para ti (+${EYE_DIFFICULTY} de dificultad).`).gold())
+  player.server.runCommandSilent(`ps_difficulty add ${player.username} ${EYE_DIFFICULTY}`) // sin aviso al jugador
 }
 
 EntityEvents.afterHurt(event => {

@@ -22,12 +22,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Se agregan Block and Board y Create Deco. Se quitan Grappling Hook Mod, Panoptic y Panopticon. Ajustes de configuración (Sodium, Iris, misiones de FTB Quests y otros).",
-  "actualizado": "2026-12-03"
+  "notas": "Nuevo libro de misiones: Field Guide, Traveler Tool Belt, Block and Board, Paraglider, mecánicas (EMI, mapa y árbol de habilidades) y ojos del End con recompensas. Aviso en el chat al completar misiones de hacer algo. Comando /guia. Olas de Wavify optimizadas.",
+  "actualizado": "2026-12-04"
 }

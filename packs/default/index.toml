@@ -1169,20 +1169,20 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/mods_utiles.snbt"
-hash = "3ecb37d154cbe2a1ec1c060a6f3a1917781116f0fc771d3c45dd0a13f5ee620c"
+file = "config/ftbquests/quests/chapters/misiones.snbt"
+hash = "c1eaedbcd9fbf2db4a585a7faf3bdcf0a722d28226e6be5a84f6e1f95bb9e29f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "85f4ea16f0fd445dfdaaf75ce20fb06c8504166f7580ec464a6795a78ff61b0c"
+hash = "e993a091e2153404765026c651abb659381de405e856b333d4cc4b282139b565"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "83c4345ca16ef06866ee3bb52741a23ba424b848c7cbaa3958b485969fd2287e"
+hash = "a2d465c1927e74a068ee27c328f1647d64d2bb584e140012719dd32b6c5b1b36"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
-hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
+hash = "789c86c80f3816018afead39ae44d7ed62b1620c4bcaaddb2e833764a67703fc"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
@@ -1594,7 +1594,7 @@ hash = "f41c32486c4fdb3853b3341b57e96d867d2a5944924bb9bb8e38ff593f6e2536"
 
 [[files]]
 file = "config/powerscale-common.toml"
-hash = "3109e5712630a8c1298bab92931203edee654fe79127e8b9120edb1a41ff1482"
+hash = "1cd3f6a21317369753f095db25d77ee9be9928412044619cfa6a01ae308162d2"
 
 [[files]]
 file = "config/powerscale-server-1.toml.bak"
@@ -1858,7 +1858,7 @@ hash = "1af52fc7d463e3763763acac682490be99a155d81b2d3b3e480a689750e89287"
 
 [[files]]
 file = "config/wavify-client.toml"
-hash = "51f610ff2e886a4e79cd1765f66bc72942036ddb7f073c020e791cd87c5b54ff"
+hash = "a4f56798d2c1d40febce1ee1dee0a569531e29e266654b46778eb3558e6968a6"
 
 [[files]]
 file = "config/weaponmaster_ydm-common.toml"
@@ -1901,6 +1901,10 @@ file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/gui/transparente.png"
+hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
@@ -1925,8 +1929,12 @@ file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/mecanicas_cliente.js"
+hash = "203047abd117e69edc7001dcda6e842b726d62061efd3468d46fe19bf64f3281"
+
+[[files]]
 file = "kubejs/client_scripts/misiones_spawn.js"
-hash = "ef2056509467edb5a6700a50b9179cc6b6fe79bb2e566ced451423f2b3192cde"
+hash = "742c8c4427aba3fb821012b1447eca200f142e2fa5ea9fe1f202d80799cb2c96"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -2073,8 +2081,24 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/server_scripts/block_and_board.js"
+hash = "d93edfa9f2538904a1d7dd423c7c144e66651aa0e269db1ddd3145db7560676b"
+
+[[files]]
+file = "kubejs/server_scripts/field_guide.js"
+hash = "4dda9704f6f8f0e17b25e903a1db152335789ba681397633ecd6fb4950837a8d"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+
+[[files]]
+file = "kubejs/server_scripts/mecanicas.js"
+hash = "99c998e1ee45ddd85472c618546e04866d43f97e8decaacc9574b8f074fb00f7"
+
+[[files]]
+file = "kubejs/server_scripts/misiones_completadas.js"
+hash = "7f912f128aab00545e09d79aa0765097aa4a80c1f4c3584259b6e985b790bf47"
 
 [[files]]
 file = "kubejs/server_scripts/ojos_loot_recetas.js"
@@ -2082,15 +2106,19 @@ hash = "db4b23a37edb3294b3d3aef972e2c79fc060c822b812bf3a91b0691ed44f9d48"
 
 [[files]]
 file = "kubejs/server_scripts/progresion_jefes.js"
-hash = "23742c929962352fd802851528b5b9b33ff30541fb265ac80de2036ec8e3c455"
+hash = "d48c15a11a2dfdf0e842dc0df5ee74ea097a4b6e57de55b772dd526c2ef53afa"
 
 [[files]]
 file = "kubejs/server_scripts/tablero_misiones.js"
-hash = "d749dc6d410f944b122d4c51a6f7fbfc0cd0367c4d41fd59adb9dccfc73749df"
+hash = "c4c42fbb0f798f0fe99e340992f3649e0143b99fee20298e939898d6d5759729"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/misiones_eventos.js"
+hash = "ca3a81cbb12b3f41fa3c4c477aa5119ff848d7045249e108b893fd4d8b7ba10d"
 
 [[files]]
 file = "mods/abridged-2.0.2-neoforge-21.1.pw.toml"

@@ -1,16 +1,16 @@
 #One-click quality. Sets chunk radius, river wave radius and density, and effects amount. Changing any of those by hand switches this to CUSTOM.
 #Allowed Values: PERFORMANCE, BALANCED, FANCY, ULTRA, CUSTOM
-quality = "FANCY"
+quality = "BALANCED"
 #Quietly spawns fewer waves and effects while your FPS is low and Wavify is part of the reason.
 autoPerformance = true
 
 [waves]
 	#Master toggle for ocean and beach (shoreline) waves.
-	enableOceanWaves = false
+	enableOceanWaves = true
 	#Chunk radius around the player that is considered for wave spawning.
 	# Default: 5
 	# Range: 3 ~ 16
-	chunkRadius = 6
+	chunkRadius = 5
 	#How many block updates a chunk can receive before being rescanned.
 	# Default: 50
 	# Range: 1 ~ 1024
@@ -70,11 +70,11 @@ autoPerformance = true
 	#Radius (in blocks) around the player within which river waves are spawned. Larger = waves appear further away, smaller = they only appear close by.
 	# Default: 56
 	# Range: 16 ~ 128
-	riverWaveSpawnRadius = 72
+	riverWaveSpawnRadius = 56
 	#River wave density - roughly how many river waves appear per 100 river water blocks near you.
 	# Default: 4.0
 	# Range: 0.0 ~ 20.0
-	riverWaveDensity = 5.0
+	riverWaveDensity = 4.0
 	#How far (in blocks) a river wave travels down the channel before fading out.
 	# Default: 18
 	# Range: 4 ~ 48
@@ -88,7 +88,7 @@ autoPerformance = true
 	#How many ripples, wakes, mist and slush pieces get spawned. 0 = none.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	effectsAmount = 1.4
+	effectsAmount = 1.0
 	#V-shaped foam trails behind moving boats, plus spray at the bow.
 	boatWakes = true
 	#Ripple rings around players and mobs wading, swimming or landing in water.

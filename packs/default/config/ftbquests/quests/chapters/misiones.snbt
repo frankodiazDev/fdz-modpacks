@@ -1,0 +1,1237 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "misiones"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "26FAE272E4FF2E20"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "7B203D590E9A0B3E"
+			rewards: [
+				{
+					id: "308A40C449822948"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "413DF86747AE9487"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "08F9BE002A68AD56"
+				item: { count: 1, id: "minecraft:spyglass" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B203D590E9A0B3E"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "3A802357AB41A391"
+			rewards: [
+				{
+					id: "51491273016CC8C8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "3572F1791AD5D540"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "2FB493141940BD72"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A802357AB41A391"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "0C512703103BF119"
+			rewards: [
+				{
+					id: "5ADCCC6F783CA58F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "34315B524771D61F"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "3C084530B27AB388"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0C512703103BF119"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "260C8402E7C37E3A"
+			rewards: [
+				{
+					id: "3BDB8ABB014E60F3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "14DE2CCB2103574D"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "3F9A80B7128314BE"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["260C8402E7C37E3A"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "4F0DC23029F9B760"
+			rewards: [
+				{
+					id: "3050EA37134F973D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 16
+					id: "0E7E98F81029AE73"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "571DF9E9A5A5F3B9"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4F0DC23029F9B760"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "3C3329DFC5210B5E"
+			rewards: [
+				{
+					id: "66D86CE0357A0210"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "1E751C1BC1E47297"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "1B3461810CA7C2B6"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3C3329DFC5210B5E"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "155AACEE85F077DF"
+			rewards: [
+				{
+					id: "59D3A857698803CA"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "5EA47BD39CBB129C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "30D3D0FAA24B19D7"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["155AACEE85F077DF"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "7E83C7472EC006A4"
+			rewards: [
+				{
+					id: "39FF59CCE99CF6C0"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					count: 4
+					id: "5817AD5EC819BB96"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "707E745D63A7EC49"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7E83C7472EC006A4"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "132E4529516E117C"
+			rewards: [
+				{
+					id: "5557D4BBCE2BB810"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 8
+					id: "10D1F6A30D4207B1"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "051C6CBD445935E9"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["132E4529516E117C"]
+			icon: {
+				id: "fieldguide:page"
+			}
+			id: "27F381AD55B6904E"
+			rewards: [
+				{
+					id: "0C8AD621FEE25A6E"
+					type: "xp_levels"
+					xp_levels: 75
+				}
+				{
+					count: 1
+					id: "1454DB3D8EEDD3FA"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "23E636C051C1D3FE"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "travelertoolbelt:belt"
+			}
+			id: "6F4CCC4E8D4D56BE"
+			rewards: [
+				{
+					id: "785B813F8401F720"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "42009D30D0E7604D"
+				item: { count: 1, id: "travelertoolbelt:belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F4CCC4E8D4D56BE"]
+			icon: {
+				id: "travelertoolbelt:copper_belt"
+			}
+			id: "0070B00E669CF715"
+			rewards: [
+				{
+					id: "1826941F6A5BA749"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "3DD7EFD52193AC95"
+				item: { count: 1, id: "travelertoolbelt:copper_belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0070B00E669CF715"]
+			icon: {
+				id: "travelertoolbelt:iron_belt"
+			}
+			id: "12C7EBA5691D449F"
+			rewards: [
+				{
+					id: "4BE02B847613966F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "692CAA2917A0DEB7"
+				item: { count: 1, id: "travelertoolbelt:iron_belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12C7EBA5691D449F"]
+			icon: {
+				id: "travelertoolbelt:gold_belt"
+			}
+			id: "168378E26DAEB172"
+			rewards: [
+				{
+					id: "70530C37E9C3FB53"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "59EA2D540F03ABF8"
+				item: { count: 1, id: "travelertoolbelt:gold_belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["168378E26DAEB172"]
+			icon: {
+				id: "travelertoolbelt:diamond_belt"
+			}
+			id: "08A8C3EC2F4692AF"
+			rewards: [
+				{
+					id: "0A0EED2AC91D3E45"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "35DA6503F983B4A6"
+				item: { count: 1, id: "travelertoolbelt:diamond_belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["08A8C3EC2F4692AF"]
+			icon: {
+				id: "travelertoolbelt:netherite_belt"
+			}
+			id: "3B81764300DEB8B4"
+			rewards: [
+				{
+					id: "4D0DF38C50F6D56C"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "5F9241B3A9E5E1E1"
+				item: { count: 1, id: "travelertoolbelt:netherite_belt" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "456AC478733751E7"
+			shape: "circle"
+			tasks: [{
+				id: "0ECB86C25F774919"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:cold_eye"
+			}
+			id: "04E802239012C1DB"
+			rewards: [
+				{
+					id: "3C4FF8D4615AC98E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "1E00B79118FAF095"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4D78708F31E3C161"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "43C7665B6AA48B63"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -7.0d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:lost_eye"
+			}
+			id: "787931E4708F3EFB"
+			rewards: [
+				{
+					id: "785D2DE6BB444CE5"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "7E60196A8DFB21C8"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B3DFE6C296E225C"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7E3AB33A603C29EA"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:wither_eye"
+			}
+			id: "634C033322301EC7"
+			rewards: [
+				{
+					id: "23A2A52CFD727232"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "26D87D594CB0AE67"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1E3E3548A7734009"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "014F06102DF5B4B6"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: -7.0d
+		}
+		{
+			dependencies: ["04E802239012C1DB", "3CCAF3F11D498CEF"]
+			icon: {
+				id: "endrem:cursed_eye"
+			}
+			id: "6A5C6A191B4F6BED"
+			rewards: [
+				{
+					id: "44223BAD3F346073"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "45F305090256A80F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "29289B74ABD94C57"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
+			}]
+			x: -4.2d
+			y: -10.0d
+		}
+		{
+			dependencies: ["04E802239012C1DB", "319BE321C601494E"]
+			icon: {
+				id: "endrem:rogue_eye"
+			}
+			id: "3CCAF3F11D498CEF"
+			rewards: [
+				{
+					id: "5EAC7C3FFC4880F2"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "23968EC3F06525D9"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "3299903C82E962FF"
+				item: { count: 1, id: "endrem:rogue_eye" }
+				type: "item"
+			}]
+			x: -2.55d
+			y: -10.0d
+		}
+		{
+			dependencies: ["787931E4708F3EFB"]
+			icon: {
+				id: "endrem:cryptic_eye"
+			}
+			id: "319BE321C601494E"
+			rewards: [
+				{
+					id: "1E0E3F0A2674BAFC"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "69443F977C3053CC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "48FA575C46444CDB"
+				item: { count: 1, id: "endrem:cryptic_eye" }
+				type: "item"
+			}]
+			x: -0.85d
+			y: -10.0d
+		}
+		{
+			dependencies: ["787931E4708F3EFB"]
+			icon: {
+				id: "endrem:corrupted_eye"
+			}
+			id: "2E88B91C2A3745E2"
+			rewards: [
+				{
+					id: "0304FABA2070E511"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "38313EB40959EF5F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "5C3DB712DE0CDA5B"
+				item: { count: 1, id: "endrem:corrupted_eye" }
+				type: "item"
+			}]
+			x: 0.85d
+			y: -10.0d
+		}
+		{
+			dependencies: ["634C033322301EC7", "2E88B91C2A3745E2"]
+			icon: {
+				id: "endrem:nether_eye"
+			}
+			id: "7A3114CEE1418B3D"
+			rewards: [
+				{
+					id: "033308C716704121"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "7AD5AF51342857DB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "62FDF5112C3F12AE"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: 2.55d
+			y: -10.0d
+		}
+		{
+			dependencies: ["634C033322301EC7", "7A3114CEE1418B3D"]
+			icon: {
+				id: "endrem:undead_eye"
+			}
+			id: "3F3815CD43ED9183"
+			rewards: [
+				{
+					id: "3571E88C4A913611"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 16
+					id: "599E6BFC64AC677E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "60E7775B8800BB10"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: 4.2d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6A5C6A191B4F6BED", "3CCAF3F11D498CEF", "1B519C4AF7138BD9"]
+			icon: {
+				id: "endrem:black_eye"
+			}
+			id: "2F8B4E1320B6FEB3"
+			rewards: [
+				{
+					id: "6F14040E5F124A05"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 4
+					id: "254586378637E6CE"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1
+					id: "383306DDCD1E232E"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "204A0655096B3967"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -12.0d
+		}
+		{
+			dependencies: ["319BE321C601494E", "2E88B91C2A3745E2"]
+			icon: {
+				id: "endrem:guardian_eye"
+			}
+			id: "1B519C4AF7138BD9"
+			rewards: [
+				{
+					id: "443ADAF04557E7E5"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 4
+					id: "145FFAEE593F35C6"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1
+					id: "08E3AD115FE86570"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7FDD2F3217766E24"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7A3114CEE1418B3D", "3F3815CD43ED9183", "1B519C4AF7138BD9"]
+			icon: {
+				id: "endrem:evil_eye"
+			}
+			id: "5D28DDDCE26D1EB0"
+			rewards: [
+				{
+					id: "0E5039EBB2349CFB"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 4
+					id: "7435FCB8AD48CAAD"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1
+					id: "1633BCB8089BBD5B"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "746C528D7D7E9F10"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: -12.0d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:witch_eye"
+			}
+			id: "0F64AA360771A19B"
+			rewards: [
+				{
+					id: "3D83FAD86CF1CACD"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "1A0DCF7DFB6EE859"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6BE40FAF484A2F52"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "5417AA6738B8EDEB"
+				item: { count: 1, id: "endrem:witch_eye" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:exotic_eye"
+			}
+			id: "6682DFB3557E2B2B"
+			rewards: [
+				{
+					id: "39721FA3DF9A9B54"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "3E85AFB3E1B85D76"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "78CA42239A230140"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "71FB0F025185B9EA"
+				item: { count: 1, id: "endrem:exotic_eye" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: -2.5d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:magical_eye"
+			}
+			id: "4197D1E46A89C88F"
+			rewards: [
+				{
+					id: "32FC9501B7A9898D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "39C7E6DB24E0B835"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "07B6EC00F85F6CFC"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "340D52A42375BAFD"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["456AC478733751E7"]
+			icon: {
+				id: "endrem:old_eye"
+			}
+			id: "047F2250B5B906FE"
+			rewards: [
+				{
+					id: "12581E4B164E58C6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "64670D278F7F5D33"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "75685CA71C07EA76"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "389C2EE47F514F5F"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "62983BE5DB79FE35"
+			shape: "circle"
+			size: 2.0d
+			tasks: [{
+				id: "26B521405215605F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "mctabletop:game_chair"
+			}
+			id: "4139499FCD3C8B29"
+			rewards: [
+				{
+					id: "67FF939823762D77"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "1FC58807F97F5155"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "18943DB14727BE62"
+					item: { count: 1, id: "mctabletop:game_chair" }
+					type: "item"
+				}
+				{
+					id: "6AB95E33CC0CE373"
+					item: { count: 1, id: "mctabletop:small_game_table" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4139499FCD3C8B29"]
+			icon: {
+				id: "mctabletop:chess_board"
+			}
+			id: "6F38F8C6E537BE52"
+			rewards: [
+				{
+					id: "3BAB94188BFF7BB3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "5A6DE458C190AB55"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "33523DB17A6D5B27"
+					type: "custom"
+				}
+			]
+			x: 5.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F38F8C6E537BE52"]
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "19212F7B05A6F60C"
+			rewards: [
+				{
+					id: "0BCD3EE0CFF19AE8"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 16
+					id: "4369F2C8A5A06F6A"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A2D66A377C6622A"
+					type: "custom"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "paraglider:paraglider"
+			}
+			id: "648304563777A8E7"
+			rewards: [
+				{
+					id: "2845D057F1DBCF4F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "50DD0AD10A064465"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "64124C2A4B31764D"
+				item: { count: 1, id: "paraglider:paraglider" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "7321A97736431EB9"
+			shape: "circle"
+			tasks: [{
+				id: "666380A7CA1A1A2D"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7321A97736431EB9"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "7ACE2D2C34C2C4CB"
+			shape: "circle"
+			tasks: [{
+				id: "2FCEF00CAC4AFD7D"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7ACE2D2C34C2C4CB"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "4148E81F77C956F3"
+			shape: "circle"
+			tasks: [{
+				id: "71DC315FE6733E23"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+	]
+}
