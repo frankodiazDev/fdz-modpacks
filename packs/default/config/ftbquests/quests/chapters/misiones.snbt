@@ -39,8 +39,8 @@
 				item: { count: 1, id: "minecraft:spyglass" }
 				type: "item"
 			}]
-			x: -7.0d
-			y: 2.0d
+			x: -7.75d
+			y: 3.5d
 		}
 		{
 			dependencies: ["7B203D590E9A0B3E"]
@@ -69,8 +69,8 @@
 				id: "2FB493141940BD72"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 3.5d
+			x: -7.75d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3A802357AB41A391"]
@@ -99,8 +99,8 @@
 				id: "3C084530B27AB388"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 5.0d
+			x: -7.75d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0C512703103BF119"]
@@ -129,8 +129,8 @@
 				id: "3F9A80B7128314BE"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 6.5d
+			x: -7.75d
+			y: 8.0d
 		}
 		{
 			dependencies: ["260C8402E7C37E3A"]
@@ -159,8 +159,8 @@
 				id: "571DF9E9A5A5F3B9"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 8.0d
+			x: -7.75d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4F0DC23029F9B760"]
@@ -189,8 +189,8 @@
 				id: "1B3461810CA7C2B6"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 9.5d
+			x: -7.75d
+			y: 11.0d
 		}
 		{
 			dependencies: ["3C3329DFC5210B5E"]
@@ -219,8 +219,8 @@
 				id: "30D3D0FAA24B19D7"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 11.0d
+			x: -7.75d
+			y: 12.5d
 		}
 		{
 			dependencies: ["155AACEE85F077DF"]
@@ -249,8 +249,8 @@
 				id: "707E745D63A7EC49"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 12.5d
+			x: -7.75d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7E83C7472EC006A4"]
@@ -279,8 +279,8 @@
 				id: "051C6CBD445935E9"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 14.0d
+			x: -7.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["132E4529516E117C"]
@@ -309,8 +309,8 @@
 				id: "23E636C051C1D3FE"
 				type: "custom"
 			}]
-			x: -7.0d
-			y: 15.5d
+			x: -7.75d
+			y: 17.0d
 		}
 		{
 			dependencies: ["62983BE5DB79FE35"]
@@ -320,9 +320,18 @@
 			id: "6F4CCC4E8D4D56BE"
 			rewards: [
 				{
-					id: "785B813F8401F720"
+					id: "222412BB5DFF3750"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 8
+				}
+				{
+					count: 32
+					id: "7F13BDF418702C81"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -331,8 +340,8 @@
 				item: { count: 1, id: "travelertoolbelt:belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 2.0d
+			x: -4.75d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6F4CCC4E8D4D56BE"]
@@ -342,9 +351,18 @@
 			id: "0070B00E669CF715"
 			rewards: [
 				{
-					id: "1826941F6A5BA749"
+					id: "3ECCA38F180537F9"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "07B7C6FE5DB4E922"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -353,8 +371,8 @@
 				item: { count: 1, id: "travelertoolbelt:copper_belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 3.5d
+			x: -4.75d
+			y: 5.1d
 		}
 		{
 			dependencies: ["0070B00E669CF715"]
@@ -364,9 +382,18 @@
 			id: "12C7EBA5691D449F"
 			rewards: [
 				{
-					id: "4BE02B847613966F"
+					id: "65A5AD9C55BC945C"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "5DA58FCBA8DCBE0E"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -375,8 +402,8 @@
 				item: { count: 1, id: "travelertoolbelt:iron_belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 5.0d
+			x: -4.75d
+			y: 6.7d
 		}
 		{
 			dependencies: ["12C7EBA5691D449F"]
@@ -386,9 +413,18 @@
 			id: "168378E26DAEB172"
 			rewards: [
 				{
-					id: "70530C37E9C3FB53"
+					id: "0C11F732CD36D155"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "47B23F166B4E3F9E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -397,8 +433,8 @@
 				item: { count: 1, id: "travelertoolbelt:gold_belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 6.5d
+			x: -4.75d
+			y: 8.3d
 		}
 		{
 			dependencies: ["168378E26DAEB172"]
@@ -408,9 +444,18 @@
 			id: "08A8C3EC2F4692AF"
 			rewards: [
 				{
-					id: "0A0EED2AC91D3E45"
+					id: "29B92D9252380F1A"
 					type: "xp_levels"
-					xp_levels: 15
+					xp_levels: 25
+				}
+				{
+					count: 4
+					id: "6C10483ECCEECF17"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -419,8 +464,8 @@
 				item: { count: 1, id: "travelertoolbelt:diamond_belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 8.0d
+			x: -4.75d
+			y: 9.9d
 		}
 		{
 			dependencies: ["08A8C3EC2F4692AF"]
@@ -430,9 +475,17 @@
 			id: "3B81764300DEB8B4"
 			rewards: [
 				{
-					id: "4D0DF38C50F6D56C"
+					id: "35FAEC101B42F51A"
 					type: "xp_levels"
-					xp_levels: 20
+					xp_levels: 35
+				}
+				{
+					id: "25AD72EE37C94B80"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
 				}
 			]
 			shape: "circle"
@@ -441,8 +494,8 @@
 				item: { count: 1, id: "travelertoolbelt:netherite_belt" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 9.5d
+			x: -4.75d
+			y: 11.5d
 		}
 		{
 			dependencies: ["62983BE5DB79FE35"]
@@ -456,7 +509,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -496,7 +549,7 @@
 				type: "item"
 			}]
 			x: -1.75d
-			y: -7.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -536,7 +589,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -7.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -576,7 +629,7 @@
 				type: "item"
 			}]
 			x: 1.75d
-			y: -7.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["04E802239012C1DB", "3CCAF3F11D498CEF"]
@@ -607,7 +660,7 @@
 				type: "item"
 			}]
 			x: -4.2d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["04E802239012C1DB", "319BE321C601494E"]
@@ -638,7 +691,7 @@
 				type: "item"
 			}]
 			x: -2.55d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["787931E4708F3EFB"]
@@ -669,7 +722,7 @@
 				type: "item"
 			}]
 			x: -0.85d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["787931E4708F3EFB"]
@@ -700,7 +753,7 @@
 				type: "item"
 			}]
 			x: 0.85d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["634C033322301EC7", "2E88B91C2A3745E2"]
@@ -731,7 +784,7 @@
 				type: "item"
 			}]
 			x: 2.55d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["634C033322301EC7", "7A3114CEE1418B3D"]
@@ -762,7 +815,7 @@
 				type: "item"
 			}]
 			x: 4.2d
-			y: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["6A5C6A191B4F6BED", "3CCAF3F11D498CEF", "1B519C4AF7138BD9"]
@@ -802,7 +855,7 @@
 				type: "item"
 			}]
 			x: -3.25d
-			y: -12.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["319BE321C601494E", "2E88B91C2A3745E2"]
@@ -842,7 +895,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -12.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["7A3114CEE1418B3D", "3F3815CD43ED9183", "1B519C4AF7138BD9"]
@@ -882,7 +935,7 @@
 				type: "item"
 			}]
 			x: 3.25d
-			y: -12.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -922,7 +975,7 @@
 				type: "item"
 			}]
 			x: -2.25d
-			y: -3.75d
+			y: -6.25d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -962,7 +1015,7 @@
 				type: "item"
 			}]
 			x: -2.25d
-			y: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -1002,7 +1055,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: -3.75d
+			y: -6.25d
 		}
 		{
 			dependencies: ["456AC478733751E7"]
@@ -1042,7 +1095,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: -2.5d
+			y: -5.0d
 		}
 		{
 			icon: {
@@ -1066,13 +1119,13 @@
 			id: "4139499FCD3C8B29"
 			rewards: [
 				{
-					id: "67FF939823762D77"
+					id: "30B466ED928A83CE"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 8
 				}
 				{
-					count: 4
-					id: "1FC58807F97F5155"
+					count: 8
+					id: "1F70AF56D41478E9"
 					item: {
 						count: 1
 						id: "minecraft:emerald"
@@ -1093,8 +1146,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 0.0d
+			x: -10.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["4139499FCD3C8B29"]
@@ -1104,16 +1157,25 @@
 			id: "6F38F8C6E537BE52"
 			rewards: [
 				{
-					id: "3BAB94188BFF7BB3"
+					id: "47D3B09925ECD007"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 12
 				}
 				{
-					count: 8
-					id: "5A6DE458C190AB55"
+					count: 12
+					id: "46A1F4E5719E1BC8"
 					item: {
 						count: 1
 						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "336344F1452CF6C7"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
 					}
 					type: "item"
 				}
@@ -1125,8 +1187,8 @@
 					type: "custom"
 				}
 			]
-			x: 5.75d
-			y: 0.0d
+			x: -10.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["6F38F8C6E537BE52"]
@@ -1136,16 +1198,24 @@
 			id: "19212F7B05A6F60C"
 			rewards: [
 				{
-					id: "0BCD3EE0CFF19AE8"
+					id: "5163EDBBA3106FDB"
 					type: "xp_levels"
-					xp_levels: 15
+					xp_levels: 20
 				}
 				{
-					count: 16
-					id: "4369F2C8A5A06F6A"
+					count: 24
+					id: "20DA69FE728C6708"
 					item: {
 						count: 1
 						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "73E702153AC8F4E1"
+					item: {
+						count: 1
+						id: "minecraft:cake"
 					}
 					type: "item"
 				}
@@ -1157,8 +1227,8 @@
 					type: "custom"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: -10.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["62983BE5DB79FE35"]
@@ -1168,16 +1238,16 @@
 			id: "648304563777A8E7"
 			rewards: [
 				{
-					id: "2845D057F1DBCF4F"
+					id: "28924726DDB1C990"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 10
 				}
 				{
-					count: 4
-					id: "50DD0AD10A064465"
+					count: 3
+					id: "24616C6F85BD701F"
 					item: {
 						count: 1
-						id: "minecraft:iron_ingot"
+						id: "paraglider:energizing_elixir_1"
 					}
 					type: "item"
 				}
@@ -1188,8 +1258,8 @@
 				item: { count: 1, id: "paraglider:paraglider" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 2.0d
+			x: 3.75d
+			y: 1.75d
 		}
 		{
 			dependencies: ["62983BE5DB79FE35"]
@@ -1203,7 +1273,7 @@
 				type: "custom"
 			}]
 			x: 0.0d
-			y: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["7321A97736431EB9"]
@@ -1217,7 +1287,7 @@
 				type: "custom"
 			}]
 			x: 0.0d
-			y: 3.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["7ACE2D2C34C2C4CB"]
@@ -1231,7 +1301,277 @@
 				type: "custom"
 			}]
 			x: 0.0d
-			y: 5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4148E81F77C956F3"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "415BFD3C58E9CCFC"
+			shape: "circle"
+			tasks: [
+				{
+					id: "129CAB57F95104CF"
+					type: "custom"
+				}
+			]
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "backpacked:backpack"
+			}
+			id: "5382D055C268B860"
+			rewards: [
+				{
+					id: "61AEF2996F602DC5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "7A56710F8F3CB3CC"
+					item: {
+						count: 1
+						id: "backpacked:unlock_token"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "68757B04FC45B7E5"
+					item: { count: 1, id: "backpacked:backpack" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "immersive_paintings:painting"
+			}
+			id: "6F4BEE5A63573975"
+			rewards: [
+				{
+					id: "19EEAF2881D513E7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "6C9179B74799A423"
+					item: {
+						count: 1
+						id: "immersive_paintings:glow_painting"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "141A6432B563463E"
+					item: {
+						count: 1
+						id: "immersive_paintings:glow_graffiti"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "214706C02EC808B1"
+					item: { count: 1, id: "immersive_paintings:painting" }
+					type: "item"
+				}
+				{
+					id: "3FA86101AE0B5BDB"
+					item: { count: 1, id: "immersive_paintings:graffiti" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "accents:sewing_station"
+			}
+			id: "5BA1ED416712D99D"
+			rewards: [
+				{
+					id: "5281FF52DC9E37F1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 3
+					id: "7F09418EDF54599F"
+					item: {
+						count: 1
+						id: "accents:sewing_kit"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "27B7C1E6780ACB3C"
+					item: { count: 1, id: "accents:sewing_station" }
+					type: "item"
+				}
+				{
+					id: "33E0B00CAF915064"
+					item: { count: 1, id: "accents:sewing_kit" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "immersive_furniture:artisans_workstation"
+			}
+			id: "179E7C5728529E7B"
+			rewards: [
+				{
+					id: "2F26852D67D1881D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 32
+					id: "6D709AD2AD798B20"
+					item: {
+						count: 1
+						id: "immersive_furniture:crafting_material"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "4911911206338066"
+					item: { count: 1, id: "immersive_furniture:artisans_workstation" }
+					type: "item"
+				}
+				{
+					id: "3DE71FBEE1575A25"
+					item: { count: 1, id: "immersive_furniture:crafting_material" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 8.75d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "just_in_blacksmith:smithin_table"
+			}
+			id: "703506D9B0105376"
+			rewards: [
+				{
+					id: "78CB020ED9CC4E96"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 12
+					id: "0FB904BE31AAE3FA"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "64BD0E6638DA13CB"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "4338E690704BA997"
+					item: { count: 1, id: "just_in_blacksmith:smithin_table" }
+					type: "item"
+				}
+				{
+					id: "03B2BDE690C3CAB8"
+					item: { count: 1, id: "just_in_blacksmith:blacksmith_guide" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["62983BE5DB79FE35"]
+			icon: {
+				id: "pastel:guidebook"
+			}
+			id: "2959246EFF85015B"
+			rewards: [
+				{
+					id: "6DEA1BD645B90B2E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 6
+					id: "7219D4CC506960E6"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2448FEF8261825D0"
+					item: {
+						count: 1
+						id: "pastel:topaz_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "69763B8B011A9A1B"
+					item: {
+						count: 1
+						id: "pastel:citrine_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5494ADBF6812F752"
+					item: { count: 1, id: "pastel:guidebook" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: -2.0d
 		}
 	]
 }

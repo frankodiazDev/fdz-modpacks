@@ -39,6 +39,39 @@ ClientEvents.tick(event => {
   if (sesionDeMisiones && !Client.screen) sesionDeMisiones = false
 })
 
+// Clic derecho en el tablero del spawn: se cancela aquí y se le avisa al servidor por MISIONES_CLIC.
+// En un servidor, la protección del spawn descarta el clic normal de quien no es operador antes de que llegue a los
+// scripts; este aviso no pasa por ahí. El servidor valida todo de nuevo (server_scripts/tablero_misiones.js).
+// Con Shift, fuera del Overworld o lejos del spawn, el Rótulo funciona normal.
+const MISIONES_CLIC = 'fdz_clic_tablero' // igual que en server_scripts/tablero_misiones.js
+const MISIONES_TABLERO = 'supplementaries:notice_board'
+const MISIONES_RADIO = 48 // igual que en server_scripts/tablero_misiones.js
+
+const RightClickBlock = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$RightClickBlock')
+const InteractionResult = Java.loadClass('net.minecraft.world.InteractionResult')
+
+NativeEvents.onEvent(RightClickBlock, event => {
+  try {
+    let level = event.getLevel()
+    if (!level.isClientSide()) return // en un solo jugador el evento también corre en el servidor integrado
+    if (String(event.getHand()) !== 'MAIN_HAND') return
+    let player = Client.player
+    if (!player || player.isShiftKeyDown()) return
+    if (String(level.dimension) !== 'minecraft:overworld') return
+    let pos = event.getPos()
+    if (String(level.getBlock(pos).id) !== MISIONES_TABLERO) return
+    let spawn = level.getSharedSpawnPos()
+    let dx = pos.getX() - spawn.getX()
+    let dz = pos.getZ() - spawn.getZ()
+    if (dx * dx + dz * dz > MISIONES_RADIO * MISIONES_RADIO) return
+
+    player.sendData(MISIONES_CLIC, { x: pos.getX(), y: pos.getY(), z: pos.getZ() })
+    console.info('misiones_spawn: clic en el tablero, aviso al servidor')
+    event.setCancellationResult(InteractionResult.SUCCESS) // mueve el brazo, como un clic normal
+    event.setCanceled(true)                                  // no abre el Rótulo ni manda el clic al servidor
+  } catch (e) { console.warn('misiones_spawn (tablero): ' + e) }
+})
+
 NativeEvents.onEvent(ScreenOpening, event => {
   try {
     let screen = event.getNewScreen()

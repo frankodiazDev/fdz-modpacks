@@ -1170,7 +1170,7 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/misiones.snbt"
-hash = "c1eaedbcd9fbf2db4a585a7faf3bdcf0a722d28226e6be5a84f6e1f95bb9e29f"
+hash = "3d2cb6cdfa90ba495b0c16e821c051a92b66582528c18623d993b4a7b700a4ce"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1178,7 +1178,7 @@ hash = "e993a091e2153404765026c651abb659381de405e856b333d4cc4b282139b565"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a2d465c1927e74a068ee27c328f1647d64d2bb584e140012719dd32b6c5b1b36"
+hash = "305774dffbe92bb24ab150b7b2045261c158500e561f92b47d35a7ae0d51b89a"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1934,7 +1934,7 @@ hash = "203047abd117e69edc7001dcda6e842b726d62061efd3468d46fe19bf64f3281"
 
 [[files]]
 file = "kubejs/client_scripts/misiones_spawn.js"
-hash = "742c8c4427aba3fb821012b1447eca200f142e2fa5ea9fe1f202d80799cb2c96"
+hash = "2a358c930afe3b033b886699b5d4069824c904509ece633759df4a832a4cfc0b"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -2094,7 +2094,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mecanicas.js"
-hash = "99c998e1ee45ddd85472c618546e04866d43f97e8decaacc9574b8f074fb00f7"
+hash = "d396377baff8ecaef3f6c70e018d0aa171bfe16ce6b2aa9dfbd4dbd6a86750be"
 
 [[files]]
 file = "kubejs/server_scripts/misiones_completadas.js"
@@ -2105,12 +2105,16 @@ file = "kubejs/server_scripts/ojos_loot_recetas.js"
 hash = "db4b23a37edb3294b3d3aef972e2c79fc060c822b812bf3a91b0691ed44f9d48"
 
 [[files]]
+file = "kubejs/server_scripts/portal_end.js"
+hash = "a32a4b47000b928191fe6dcba193dccbff4e739ec9daa418c88cdfd7bd2705d4"
+
+[[files]]
 file = "kubejs/server_scripts/progresion_jefes.js"
 hash = "d48c15a11a2dfdf0e842dc0df5ee74ea097a4b6e57de55b772dd526c2ef53afa"
 
 [[files]]
 file = "kubejs/server_scripts/tablero_misiones.js"
-hash = "c4c42fbb0f798f0fe99e340992f3649e0143b99fee20298e939898d6d5759729"
+hash = "716941bb093f8586141284be6c55f3d124012fd470f0cb10cd179c4a425d5dda"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
