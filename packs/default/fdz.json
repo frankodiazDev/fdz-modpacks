@@ -22,12 +22,12 @@
   "excluir": [],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Arreglo del crash al usar Inventory Use en el servidor",
+  "notas": "Arreglo del crash de Inventory Use (la versión anterior no lo arreglaba en el cliente)",
   "actualizado": "2026-12-04"
 }

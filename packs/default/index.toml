@@ -2118,7 +2118,7 @@ hash = "869f209522c3fd2955cdcadefd41a2fcee07a9c3390bbe0d4d626a57de5841fe"
 
 [[files]]
 file = "kubejs/startup_scripts/inventory_use_arreglo.js"
-hash = "d7969e8f7583f7e652291fccdefd2a1ac715b6cf71177184e4257f10d1c42acd"
+hash = "2c7d69fe4c86b625218128f1938d52d79f335c0c440aa840325ad326dfade467"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

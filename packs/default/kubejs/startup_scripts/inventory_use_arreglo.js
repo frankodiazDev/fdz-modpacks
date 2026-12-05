@@ -11,6 +11,7 @@
 const EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const ItemStackedOnOtherEvent = Java.loadClass('net.neoforged.neoforge.event.ItemStackedOnOtherEvent')
 const PlayerClone = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$Clone')
+const ServerPlayer = Java.loadClass('net.minecraft.server.level.ServerPlayer')
 
 let InvUseBotones = null
 let InvUseBoton = null
@@ -27,9 +28,11 @@ if (InvUseBotones) {
       let player = event.getPlayer()
       if (!player || InvUseBotones.get(player) != null) return
       let boton = InvUseBoton.SECONDARY
-      if (player.level().isClientSide()) {
-        let ClientConfig = Java.loadClass('de.redstoner_zockt.inventory_use.config.ClientConfig')
-        boton = ClientConfig.USE_MOUSE_BUTTON.get().getButton()
+      if (!(player instanceof ServerPlayer)) { // en el cliente (en KubeJS `level` es propiedad, no método)
+        try {
+          let ClientConfig = Java.loadClass('de.redstoner_zockt.inventory_use.config.ClientConfig')
+          boton = ClientConfig.USE_MOUSE_BUTTON.get().getButton()
+        } catch (e) { console.warn('inventory_use_arreglo (config del cliente, uso secondary): ' + e) }
       }
       InvUseBotones.put(player, boton)
     } catch (e) { console.warn('inventory_use_arreglo: ' + e) }
