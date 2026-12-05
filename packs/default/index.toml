@@ -2117,6 +2117,10 @@ file = "kubejs/server_scripts/tablero_misiones.js"
 hash = "869f209522c3fd2955cdcadefd41a2fcee07a9c3390bbe0d4d626a57de5841fe"
 
 [[files]]
+file = "kubejs/startup_scripts/inventory_use_arreglo.js"
+hash = "d7969e8f7583f7e652291fccdefd2a1ac715b6cf71177184e4257f10d1c42acd"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 

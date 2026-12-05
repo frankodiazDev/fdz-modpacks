@@ -6,14 +6,14 @@
       "nombre": "pichu",
       "descripcion": "",
       "icono": "icon.png",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "minecraft": "1.21.1",
       "loader": {
         "tipo": "neoforge",
         "version": "21.1.266"
       },
       "actualizado": "2026-12-04",
-      "notas": "Comando /MisionHouse para que los operadores muevan la casa de misiones; el tablero funciona a 16 bloques de ella"
+      "notas": "Arreglo del crash al usar Inventory Use en el servidor"
     },
     {
       "id": "pichucraft",
