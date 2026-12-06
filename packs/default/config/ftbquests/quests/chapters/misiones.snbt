@@ -295,7 +295,6 @@
 					xp_levels: 75
 				}
 				{
-					count: 1
 					id: "1454DB3D8EEDD3FA"
 					item: {
 						count: 1
@@ -632,7 +631,10 @@
 			y: -9.5d
 		}
 		{
-			dependencies: ["04E802239012C1DB", "3CCAF3F11D498CEF"]
+			dependencies: [
+				"04E802239012C1DB"
+				"3CCAF3F11D498CEF"
+			]
 			icon: {
 				id: "endrem:cursed_eye"
 			}
@@ -663,7 +665,10 @@
 			y: -11.5d
 		}
 		{
-			dependencies: ["04E802239012C1DB", "319BE321C601494E"]
+			dependencies: [
+				"04E802239012C1DB"
+				"319BE321C601494E"
+			]
 			icon: {
 				id: "endrem:rogue_eye"
 			}
@@ -756,7 +761,10 @@
 			y: -11.5d
 		}
 		{
-			dependencies: ["634C033322301EC7", "2E88B91C2A3745E2"]
+			dependencies: [
+				"634C033322301EC7"
+				"2E88B91C2A3745E2"
+			]
 			icon: {
 				id: "endrem:nether_eye"
 			}
@@ -787,7 +795,10 @@
 			y: -11.5d
 		}
 		{
-			dependencies: ["634C033322301EC7", "7A3114CEE1418B3D"]
+			dependencies: [
+				"634C033322301EC7"
+				"7A3114CEE1418B3D"
+			]
 			icon: {
 				id: "endrem:undead_eye"
 			}
@@ -818,7 +829,11 @@
 			y: -11.5d
 		}
 		{
-			dependencies: ["6A5C6A191B4F6BED", "3CCAF3F11D498CEF", "1B519C4AF7138BD9"]
+			dependencies: [
+				"6A5C6A191B4F6BED"
+				"3CCAF3F11D498CEF"
+				"1B519C4AF7138BD9"
+			]
 			icon: {
 				id: "endrem:black_eye"
 			}
@@ -839,7 +854,6 @@
 					type: "item"
 				}
 				{
-					count: 1
 					id: "383306DDCD1E232E"
 					item: {
 						count: 1
@@ -858,7 +872,10 @@
 			y: -13.5d
 		}
 		{
-			dependencies: ["319BE321C601494E", "2E88B91C2A3745E2"]
+			dependencies: [
+				"319BE321C601494E"
+				"2E88B91C2A3745E2"
+			]
 			icon: {
 				id: "endrem:guardian_eye"
 			}
@@ -879,7 +896,6 @@
 					type: "item"
 				}
 				{
-					count: 1
 					id: "08E3AD115FE86570"
 					item: {
 						count: 1
@@ -898,7 +914,11 @@
 			y: -13.5d
 		}
 		{
-			dependencies: ["7A3114CEE1418B3D", "3F3815CD43ED9183", "1B519C4AF7138BD9"]
+			dependencies: [
+				"7A3114CEE1418B3D"
+				"3F3815CD43ED9183"
+				"1B519C4AF7138BD9"
+			]
 			icon: {
 				id: "endrem:evil_eye"
 			}
@@ -919,7 +939,6 @@
 					type: "item"
 				}
 				{
-					count: 1
 					id: "1633BCB8089BBD5B"
 					item: {
 						count: 1
@@ -1181,12 +1200,10 @@
 				}
 			]
 			shape: "circle"
-			tasks: [
-				{
-					id: "33523DB17A6D5B27"
-					type: "custom"
-				}
-			]
+			tasks: [{
+				id: "33523DB17A6D5B27"
+				type: "custom"
+			}]
 			x: -10.0d
 			y: 5.5d
 		}
@@ -1221,12 +1238,10 @@
 				}
 			]
 			shape: "circle"
-			tasks: [
-				{
-					id: "3A2D66A377C6622A"
-					type: "custom"
-				}
-			]
+			tasks: [{
+				id: "3A2D66A377C6622A"
+				type: "custom"
+			}]
 			x: -10.0d
 			y: 7.5d
 		}
@@ -1310,12 +1325,10 @@
 			}
 			id: "415BFD3C58E9CCFC"
 			shape: "circle"
-			tasks: [
-				{
-					id: "129CAB57F95104CF"
-					type: "custom"
-				}
-			]
+			tasks: [{
+				id: "129CAB57F95104CF"
+				type: "custom"
+			}]
 			x: 0.0d
 			y: 8.75d
 		}
@@ -1342,13 +1355,11 @@
 				}
 			]
 			shape: "circle"
-			tasks: [
-				{
-					id: "68757B04FC45B7E5"
-					item: { count: 1, id: "backpacked:backpack" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "68757B04FC45B7E5"
+				item: { count: 1, id: "backpacked:backpack" }
+				type: "item"
+			}]
 			x: 3.75d
 			y: 3.5d
 		}
@@ -1563,13 +1574,11 @@
 				}
 			]
 			shape: "circle"
-			tasks: [
-				{
-					id: "5494ADBF6812F752"
-					item: { count: 1, id: "pastel:guidebook" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5494ADBF6812F752"
+				item: { count: 1, id: "pastel:guidebook" }
+				type: "item"
+			}]
 			x: 3.75d
 			y: -2.0d
 		}

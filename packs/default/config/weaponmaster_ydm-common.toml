@@ -28,9 +28,9 @@
 	#Slot 9
 	s9 = true
 	#Shield
-	shield = true
+	shield = false
 	#Banner
-	banner = true
+	banner = false
 	#main hand
 	main_hand = false
 	#off hand

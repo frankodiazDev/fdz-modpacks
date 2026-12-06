@@ -6,14 +6,14 @@
       "nombre": "pichu",
       "descripcion": "",
       "icono": "icon.png",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "minecraft": "1.21.1",
       "loader": {
         "tipo": "neoforge",
         "version": "21.1.266"
       },
-      "actualizado": "2026-12-04",
-      "notas": "Arreglo del crash de Inventory Use (la versión anterior no lo arreglaba en el cliente)"
+      "actualizado": "2026-12-05",
+      "notas": "Corail Tombstone reemplaza a Corpse. El inventario de supervivencia ahora tiene accesos al mapa, los waypoints, el árbol de habilidades y el conocimiento de la muerte. Se desactivó el minimapa de Diorama; el mapa grande sigue disponible. También se ajustaron las misiones."
     },
     {
       "id": "pichucraft",

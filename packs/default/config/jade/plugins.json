@@ -59,6 +59,10 @@
     "entity": true,
     "entity_variant": true
   },
+  "tombstone": {
+    "decorative_graves": true,
+    "player_graves": true
+  },
   "quark": {
     "oretoise_eating_cooldown": true
   },
@@ -81,9 +85,6 @@
   },
   "underlay": {
     "overlay": true
-  },
-  "corpse": {
-    "corpse": true
   },
   "item_descriptions": {
     "block_descriptions": true,

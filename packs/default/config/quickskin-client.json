@@ -8,6 +8,7 @@
   "showTitleScreenPreview": true,
   "showPauseMenuPreview": true,
   "compactChangeSkinButton": false,
+  "hideChangeSkinButton": false,
   "hudOverlayRotation": 20.0,
   "sizeModelPreviewPercentageTitleScreen": 0,
   "sizeModelPreviewPercentageSkinMenu": 0,
@@ -35,22 +36,24 @@
   "skinSortMode": "LATEST_LAST",
   "skinListRows": false,
   "menuBackgroundStyle": "vanilla_blur",
+  "immersiveMenu": true,
   "enablePlayerOwnSkinSystem": true,
-  "activeSkinHash": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
+  "activeSkinHash": "sha256-fc50e2fce95b24d82b4e185decb84e97fe75488bb84f5630bacc0a2c67758230",
   "activeCpmModelHash": "",
-  "pendingCpmSkinModeReset": false,
+  "pendingCpmSkinModeReset": true,
   "activeModelType": "auto",
   "activeCapeHash": "known:__NONE__",
   "activeElytraId": "",
-  "playerOwnSkinHash": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
+  "playerOwnSkinHash": "sha256-fc50e2fce95b24d82b4e185decb84e97fe75488bb84f5630bacc0a2c67758230",
   "playerOwnSkinHidden": false,
   "capesFollowSkins": true,
   "sharedLibraryPreferencesMerged": true,
-  "playerOwnSkinTexture": "https://textures.minecraft.net/texture/35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
-  "playerOwnSkinAccount": "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79:ElFDZ",
+  "playerOwnSkinTexture": "https://textures.minecraft.net/texture/fc50e2fce95b24d82b4e185decb84e97fe75488bb84f5630bacc0a2c67758230",
+  "playerOwnSkinAccount": "302de01c-eb8b-40e3-8898-77b4a7e728f9:FRANQUITOXX",
   "accountSkins": {
     "skins": {
-      "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79:ElFDZ": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4"
+      "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79:ElFDZ": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
+      "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79:PlayerTest245": "sha256-8f52dc9503cbe55c101cf73c8aa754da324a481774d34e54abf660022adbd420"
     },
     "migrated": true
   },

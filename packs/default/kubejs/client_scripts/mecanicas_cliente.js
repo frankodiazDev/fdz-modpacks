@@ -2,7 +2,7 @@
 // el jugador abre una. El servidor (server_scripts/mecanicas.js) completa la misión que corresponde.
 // - EMI: pantalla de recetas      -> 'emi'
 // - Diorama: mapa del mundo        -> 'mapa'
-// - Pufferfish's Skills: el árbol  -> 'habilidades'
+// - Pufferfish's Skills: el árbol y Corail Tombstone: conocimiento -> 'habilidades'
 // Cada aviso se manda una vez por sesión de juego.
 
 const MECANICAS_CANAL = 'fdz_mecanica' // igual que en server_scripts/mecanicas.js
@@ -14,7 +14,8 @@ const MECANICAS_PANTALLAS = []
 ;[
   ['emi', 'dev.emi.emi.screen.RecipeScreen'],
   ['mapa', 'dev.diorama.MapScreen'],
-  ['habilidades', 'net.puffish.skillsmod.client.gui.SkillsScreen']
+  ['habilidades', 'net.puffish.skillsmod.client.gui.SkillsScreen'],
+  ['habilidades', 'ovh.corail.tombstone.gui.ScreenKnowledge']
 ].forEach(par => {
   try {
     MECANICAS_PANTALLAS.push([par[0], Java.loadClass(par[1])])

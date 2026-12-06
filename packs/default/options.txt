@@ -15,7 +15,7 @@ prioritizeChunkUpdates:0
 fullscreen:false
 gamma:1.0
 graphicsMode:1
-guiScale:3
+guiScale:2
 maxFps:80
 mipmapLevels:0
 narrator:0
@@ -58,7 +58,7 @@ chatLineSpacing:0.0
 textBackgroundOpacity:0.5
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:false
+advancedItemTooltips:true
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -161,8 +161,10 @@ key_quark.keybind.lock_rotation:key.keyboard.unknown
 key_quark.keybind.narrator_readout:key.keyboard.unknown
 key_quark.keybind.narrator_full_readout:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.unknown
-key_key.corpse.death_history:key.keyboard.unknown
 key_key.block_factorys_bosses.dodge_roll:key.keyboard.unknown
+key_tombstone.message.knowledge_of_death:key.keyboard.o
+key_tombstone.message.config:key.keyboard.unknown
+key_tombstone.message.compendium:key.keyboard.unknown
 key_accessories.key.open_accessories_screen:key.keyboard.unknown
 key_key.jetpack.toggle_active.description:key.keyboard.unknown
 key_key.jetpack.toggle_hover.description:key.keyboard.unknown
@@ -189,7 +191,7 @@ key_key.diorama.turn_map:key.keyboard.unknown
 key_key.atmospherics.open:key.keyboard.unknown
 key_gnetum.config.keyMapping:key.keyboard.unknown
 key_cos.key.opencosarmorinventory:key.keyboard.unknown
-key_key.weaponmaster_ydm.opengui:key.keyboard.v:CONTROL
+key_key.weaponmaster_ydm.opengui:key.keyboard.n
 key_key.boss_checklist.open_checklist:key.keyboard.unknown
 key_placebo.toggleTrails:key.keyboard.unknown
 key_placebo.toggleWings:key.keyboard.unknown
@@ -242,7 +244,7 @@ key_key.ftbquests.gui_quest_panel.add_line:key.keyboard.unknown
 key_key.ftbquests.gui_quest_panel.add_image:key.keyboard.unknown
 key_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
-key_key.backpacked.open_management:key.keyboard.unknown
+key_key.backpacked.open_management:key.keyboard.v:CONTROL
 key_key.kubejs.kubedex:key.keyboard.unknown
 key_create.keyinfo.toolmenu:key.keyboard.left.alt
 key_create.keyinfo.toolbelt:key.keyboard.left.alt

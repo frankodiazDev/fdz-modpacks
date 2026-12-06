@@ -618,7 +618,7 @@ hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "3ef5fc12d2c1982d4aa1a8d6a555589d7b5da3c46e49ba3c2095fe8ceb24cb5d"
+hash = "4fd597253def949f5f1937a2cc30acdbd104420a93fcf62de1bbeded5157c537"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
@@ -654,7 +654,7 @@ hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
 
 [[files]]
 file = "config/bountiful/errors.log"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "50ae1042c321e03ae7acb0acb42c3f416f632f24ea69160d40c5c963db258ae8"
 
 [[files]]
 file = "config/c2me.toml"
@@ -861,6 +861,10 @@ file = "config/defaultoptions-common.toml"
 hash = "a1d7ce1bf07d787b9468423697c89a096ed7198d2b74dd55f47b709adf76352a"
 
 [[files]]
+file = "config/diorama-server.properties"
+hash = "f8de8e808fc30aea5189ef0490f7c399d56188ccfb1d7f1321bb16d669d349d6"
+
+[[files]]
 file = "config/dragonfight.json"
 hash = "26857e8aa22a1f8f8d9eab3e4c55a25f4bb9b0ba9d10cdb4981984611bdf2755"
 
@@ -998,7 +1002,7 @@ hash = "2e45fad8b1f64480f223f2c48be441d2e6d9768581fce2f247483574335b383c"
 
 [[files]]
 file = "config/emi.css"
-hash = "c54e233d9e67d6dfe09082c9d48d5d08485220cd9f0df73a7d709bac40d2e7b0"
+hash = "d015068ed64350965cfb4eb594a4b14727ae9f4aae578ee9325769beba97082e"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/endrem.json"
@@ -1154,7 +1158,7 @@ hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
-hash = "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
+hash = "cc13e70fab7639c7383915088da21575b343eccbc9f2619a6a13fba5f3f89f95"
 
 [[files]]
 file = "config/ftbqopt.snbt"
@@ -1170,15 +1174,15 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/misiones.snbt"
-hash = "3d2cb6cdfa90ba495b0c16e821c051a92b66582528c18623d993b4a7b700a4ce"
+hash = "04598486e71a7c9f03d2805055b68625c3a3cff421a3bb4b749a6076b70227e7"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "e993a091e2153404765026c651abb659381de405e856b333d4cc4b282139b565"
+hash = "5c9c058dd7074f1bd6c5f9b7241968288a384a08f97b8a960cdebf817ac4c7a8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "305774dffbe92bb24ab150b7b2045261c158500e561f92b47d35a7ae0d51b89a"
+hash = "fa117ce89233a1da42a615bc0f05088e1e4e8ace68eed4387e4b88ac91c33787"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1205,32 +1209,12 @@ file = "config/getittogetherdrops-server.toml"
 hash = "2fa0c89699e3fbed21958660229b0674abdfa5de399754223cd885f721c0b339"
 
 [[files]]
-file = "config/grapplemod-client.json"
-hash = "4d5d43e05581276931d81a19e9f58eb441ebe6edea9efaacdb943eeaabd3e50f"
-
-[[files]]
-file = "config/grapplemod-common.json"
-hash = "a4d05974cb8f34f0edec22dc5fc8907bd898df1675d3cd7294ae3d9b2113c723"
-
-[[files]]
-file = "config/grapplemod-properties.json"
-hash = "ec22ff35a951ebc0dabcf313b200dc893e537cbeb8d86994bf5075b35938711b"
-
-[[files]]
 file = "config/handson_delight-book.properties"
 hash = "a541f3b5e9e57ac2c2238fc96dc5c7c83546825d0ebbdb98e4e311a0b9517aeb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "3a74b398c9361408b8023eead2faa110111e5ce57630ce87b5ae93bc4325ee33"
-
-[[files]]
-file = "config/handson_vanilla-book.properties"
-hash = "d8ee6e585b327e4b7f019f28c08e08abc5955836cc49d43d91430f77bbe0f62e"
-
-[[files]]
-file = "config/handson_vanilla.properties"
-hash = "e8212e43e3b415e64e8a13ed4054f4808d6c413a1e39bc16709bd40aa073e852"
+hash = "85ea7a97473b9e153570a9cfa20010b5ccbacc2e359b1cea2eee1f175a3910db"
 
 [[files]]
 file = "config/imb-client.toml"
@@ -1278,7 +1262,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d8cfea3cb2d9e6f09c7e9ce60eba9e51e9e5fd9588b5db1c591c54a2607b0470"
+hash = "d37b2990c5fb18a5af92823988b526b597047fce2466d2d0cde0ea2b756beeab"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -1322,11 +1306,11 @@ hash = "5754114a0a663b321793a61f741bafa70c2a6dd649657260cdc096600763ad94"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "a29f1eecc57eed20ab2b0c2bf8a9a8965727d359817ba909bfd53f288ae191e4"
+hash = "f3a45c2831e9c6a0562f79509996a3eaaf7a7282d00e10428c7ca069b7e70330"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "4a1f990792311bdc712726c9dcaa2ae19920bd74ffd169a7e6e252a97d5c523a"
+hash = "ae9c6abc720e5867016f5d02e2bfbaff84b0171486145b04382214e53f84fe21"
 
 [[files]]
 file = "config/jei-server.toml"
@@ -1398,7 +1382,7 @@ hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "ffeec7085e038beac7cf1d9b0fc1a381e648ce4b3591dd344324530f8d9591ec"
+hash = "7323f0507d8c533cf68f9ccdef4678499eb1ae5cfbe7a549711ac14b1736a908"
 
 [[files]]
 file = "config/limitedchunks.json"
@@ -1630,7 +1614,7 @@ hash = "9d3d854630fa12d6f4ddf124c00c0e0b3578c792bc97fde7b58df19fe09b5c47"
 
 [[files]]
 file = "config/quickskin-client.json"
-hash = "94ed5baf1e610ce26c8b58c6e39757979ade4df530811a4ab3ac99cc4a4e5574"
+hash = "76834a762cef45d397b9c78914c4fe8c3374bbee0f1ec469d0edcdc734c9b539"
 
 [[files]]
 file = "config/quickskin-nicknames.txt"
@@ -1642,7 +1626,7 @@ hash = "539f99b02dcfb580b4a3e405bc819f1fd9582649accf6e07da79d9f6098398fd"
 
 [[files]]
 file = "config/quickskin_preferences.json"
-hash = "87d9739f0be8a878c9f3375b144f934df22961f22116bf31e36e4a2937e41599"
+hash = "8de2696b18d32e3f45e59e89a88866b54a2cbfdbd939eb3adf511c115694c400"
 
 [[files]]
 file = "config/recipeessentials.json"
@@ -1670,11 +1654,11 @@ hash = "05ba30503f841754cf91345b7effb275d8914192b48bf12050e0c853de16f0a5"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "9069a7abd12f4bad52b9c814659110f0a7d63c53efd422861dcb04d7b6699b30"
+hash = "4ffa34b877569621582de48b93e3fb9c99371d692c3bb0e0915a386f4cbb3a3a"
 
 [[files]]
 file = "config/RuOK.toml"
-hash = "5ac39e58483a74721d957f3b7f5f6d037e3b2663c9090d280d49e82426a034f4"
+hash = "6deb4e657ac5aedf857729d11410e0a5bbb2590ab5a8bae5e47345823a8500e7"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -1742,7 +1726,7 @@ hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
-hash = "74324e247de5b8c52fa54c5ab2b4202323717b70222c4e62ff02ec140c787093"
+hash = "b7d7ee0590be43190afe1ebfa9751a4a65907eb2e49613b1a2b0b41e4dcf6062"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -1750,7 +1734,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "a6078f8ed288e6561124dbc0d82ca8d51055986174da88afcf5124914a70c645"
+hash = "047100e109313fa257dece6c00e9d98aa87776561c3e662430e374115984c28c"
 
 [[files]]
 file = "config/spark/activity.json"
@@ -1809,6 +1793,62 @@ file = "config/terralith.json"
 hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 
 [[files]]
+file = "config/tombstone-client.toml"
+hash = "a5d75697b44476b81a5abdfa2686a9300d6e619a2573a84541de1639874a4487"
+
+[[files]]
+file = "config/tombstone-common.toml"
+hash = "79af0b364c3ac2cd80f29bb3fe2fb3f2fde4712a5599ef3aa9600a6aafb49e6a"
+
+[[files]]
+file = "config/tombstone-server.toml"
+hash = "aa35cb71a908b8ce7d8547c8581ab831c1469edade5980ef9a99d67ed557c93f"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-abandoned_grave.json"
+hash = "ef13b6c06376cdeced96a66005b9df33baf304ba3cf5c6bc25abc5a5a9631ae0"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-archaeology.json"
+hash = "5e4a9d4f0c7a23c0f53b03787bb72a24e3cdf46986821826a7ec36cbe2628b17"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-cat_morning.json"
+hash = "e1d2a8abbc4844994f632e32087e50eff38e9811433df18e504cc6f6d9679fa4"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-chest_treasure.json"
+hash = "b995aea4eec3ea13ad1652ea3fe5b6106e66faa5a9267ca8a9cf50d59c47c560"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-lost_treasure.json"
+hash = "90e92fdb2592438409baf4ee6b177a35e4bf85b06458adc50c53acb2dd8f3185"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-seeker_rod.json"
+hash = "9a4ea792b6befda58cf505456b140494cc8682e2e0d607e0be440fb274d5bba0"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-sniffer_digging.json"
+hash = "f8c3b3bdff731ceb4409f34002e05f596853e83403bb49d5b70d803c0d2a2804"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-undead_boss.json"
+hash = "a54e32b9b8219e080e159dd991c434803ac3dc2a0058a7c77f180cae04ce09a9"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-pool-undead_mob.json"
+hash = "3a4897fa8f813051ab2262bd366402b90fb5d8490ce6628b50e2407d34c185b2"
+
+[[files]]
+file = "config/tombstone/loottables/tombstone-table-chest_treasure.json"
+hash = "842729012ea9f24e5230b4508fcad8221575eea4046a3561f2e07028cb657855"
+
+[[files]]
+file = "config/tombstone/version.info"
+hash = "3b41fa7923a23457556a4b3fb21c9ca31210200090c9a67532fe704284cdbedb"
+
+[[files]]
 file = "config/too_many_entities.json"
 hash = "17af3c052409bf958254f826e34ea65e9679a568744147a55e6feccf41b3a2c4"
 
@@ -1862,7 +1902,7 @@ hash = "a4f56798d2c1d40febce1ee1dee0a569531e29e266654b46778eb3558e6968a6"
 
 [[files]]
 file = "config/weaponmaster_ydm-common.toml"
-hash = "99028b1b70e10878135d724fddc499326e2dfeb8b96f80404fff9eb802321e33"
+hash = "8fdfdd5ef6eb778397686a861a6426d24c18ea55cd969578e2739846553748e6"
 
 [[files]]
 file = "config/yacl.json5"
@@ -1925,12 +1965,20 @@ file = "kubejs/assets/pack/lang/es_mx.json"
 hash = "0e0c09ce2d5a78349c8b1207cf301e4dff6957b0f6aea5d655cd5ba81ee1c9ea"
 
 [[files]]
+file = "kubejs/client_scripts/diorama_minimapa.js"
+hash = "6513b33e390bf2a92f26691715d055f481e0bc5ee49e1a357133354f0989815c"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/mapa_inventario.js"
+hash = "723c317a68eb430a6419ebc921137d962aec85bc231d009e2affcdc49bf7f52c"
+
+[[files]]
 file = "kubejs/client_scripts/mecanicas_cliente.js"
-hash = "203047abd117e69edc7001dcda6e842b726d62061efd3468d46fe19bf64f3281"
+hash = "0cb63b6412a1acdebb520e2941a014326953f3c491df16b4c859d6c668c7a04b"
 
 [[files]]
 file = "kubejs/client_scripts/misiones_spawn.js"
@@ -2364,16 +2412,6 @@ hash = "0cceaf72e5fcc2bf712a12bf08e6e03d8c99a9938f374ce8927ec27b01a51aa2"
 metafile = true
 
 [[files]]
-file = "mods/corpse-neoforge-1.21.1-1.1.22.pw.toml"
-hash = "6fb0356c46a3ae756f6e0194c063068a28d381ab966498a51c7e0e033190b931"
-metafile = true
-
-[[files]]
-file = "mods/corpsecurioscompat-1.21.1-neoforge-4.2.1.pw.toml"
-hash = "01c2936334bf10d04c8ff42eceabeaf7b911a14c2427e84e57575d8b80549864"
-metafile = true
-
-[[files]]
 file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.pw.toml"
 hash = "810b689e48c89499f217a3fece0c6b5840996339c4a960215359afba4ac4c5d8"
 metafile = true
@@ -2381,11 +2419,6 @@ metafile = true
 [[files]]
 file = "mods/cosmeticarmours---1.6.0.2---1.21.1---neoforge.pw.toml"
 hash = "8747b0f090eb06d7380e75f152a51ba1989f2c4068ee944b9802f58d65d29bca"
-metafile = true
-
-[[files]]
-file = "mods/cosmeticcorpsecompat-1.21.1-neoforge-4.0.1.pw.toml"
-hash = "4929cbc0f1fb7ba8a235e55b76cc325158cfe0c975b69a1fceb83ef0eefdbeb0"
 metafile = true
 
 [[files]]
@@ -2711,11 +2744,6 @@ metafile = true
 [[files]]
 file = "mods/handson_furniture-neoforge-1.21.1-1.2.1.pw.toml"
 hash = "e04a5cd462ad0cbfc8f8a9dd32ca3719b3187d4eb2755539f675878fb94d1ea6"
-metafile = true
-
-[[files]]
-file = "mods/handson_vanilla-neoforge-1.21.1-1.2.2.pw.toml"
-hash = "4dc09223a4cb452a634846b36cb6d0c006d73ccc41d2c6ae6e958a011a7f70f4"
 metafile = true
 
 [[files]]
@@ -3279,6 +3307,11 @@ hash = "4c00d04f5e2fb43cd3c85dad460ac8160dcc2e69edca98877546cacacb72e712"
 metafile = true
 
 [[files]]
+file = "mods/tombstone-neoforge-1.21.1-9.5.6.pw.toml"
+hash = "e0e301636a80e3f09dbdce8ac6df5045f976764a92b29b33c10c901685981779"
+metafile = true
+
+[[files]]
 file = "mods/too-many-entities-1.21.1-neoforge-v1.2.0.pw.toml"
 hash = "2bac6783962d1ff36c75d1d4454226daf645047b8ce66f303dd24618fb86ec96"
 metafile = true
@@ -3340,5 +3373,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "396abff267f1efa10de35320ae7d1612f4b02b55bedda9382931c9c5ef944675"
+hash = "36b20cb305cd00b55275e47b99d3eadaa42cda00be00383074fe10cc537fba29"
 preserve = true
