@@ -1,0 +1,12 @@
+name = "minevegas-casino-neoforge-1.21.1-1.1.2"
+filename = "minevegas-casino-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "a2241e7ebd71ca5fb058a10eb60803ee85689ad13609f68f4bc3cd7f6a8aac99810abf7ecd4e8179e3e75297653b3b369f03ede00f0a74f126a668745ac3cc24"
+url = "https://edge.forgecdn.net/files/9548/47/minevegas-casino-neoforge-1.21.1-1.1.2.jar"
+
+[update.curseforge]
+file-id = 9548047
+project-id = 1732776

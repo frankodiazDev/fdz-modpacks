@@ -1,0 +1,12 @@
+name = "MobCatcher-NeoForge-1.21.1-1.5.4"
+filename = "MobCatcher-NeoForge-1.21.1-1.5.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f3d190c8d0befe5506f90f163a9e844d002b6a56a2c63e3d8b54239dfcc10a989559b65ab839646fc1b205a6987b97bc1ea60b4055fa525b1377187b32dc0045"
+url = "https://edge.forgecdn.net/files/5615/241/MobCatcher-NeoForge-1.21.1-1.5.4.jar"
+
+[update.curseforge]
+file-id = 5615241
+project-id = 498389

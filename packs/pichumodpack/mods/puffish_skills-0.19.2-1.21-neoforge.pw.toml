@@ -1,0 +1,8 @@
+name = "puffish_skills-0.19.2-1.21-neoforge"
+filename = "puffish_skills-0.19.2-1.21-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "0dd07a6ca391ce00975f5b6c147cd993ce83d4ab3dde634885bc124f2d7fdfdcb631425539e2dbfdf7e0925795737c27bd4560aa5a6940ac0547dbd72c130b7f"
+url = "https://cdn.modrinth.com/data/hqQqvaa4/versions/8tfcI2wU/puffish_skills-0.19.2-1.21-neoforge.jar"

@@ -1,0 +1,12 @@
+name = "ftb-quests-neoforge-2101.1.39"
+filename = "ftb-quests-neoforge-2101.1.39.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "7fcb961c60fef951b4c3cbfd33c86fbffb22359a73794e78379398fd2254361dd318984b6311ad67919f4d6a0d049bf8782064c7a939f19fba813dd41d2a4c99"
+url = "https://edge.forgecdn.net/files/9650/792/ftb-quests-neoforge-2101.1.39.jar"
+
+[update.curseforge]
+file-id = 9650792
+project-id = 289412

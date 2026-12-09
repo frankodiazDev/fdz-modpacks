@@ -1,0 +1,29 @@
+{
+  "players": {
+    "a3bdf6a4-dcc5-4ef1-a86f-fa43eeba3c79": {
+      "lastSkinId": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
+      "lastModelType": "classic",
+      "favorites": {}
+    },
+    "04f7331b-6f09-3fc9-ac2e-aa31d8f26e2d": {
+      "lastSkinId": "sha256-35091c15bda7078529046835f16ef36e4c5397a1958ab9c753d35f4c59de1eb4",
+      "lastModelType": "classic",
+      "favorites": {}
+    },
+    "9966e021-fbd1-39bc-934a-533964b9e6c9": {
+      "lastSkinId": "sha256-8f52dc9503cbe55c101cf73c8aa754da324a481774d34e54abf660022adbd420",
+      "lastModelType": "slim",
+      "favorites": {}
+    },
+    "302de01c-eb8b-40e3-8898-77b4a7e728f9": {
+      "lastSkinId": "sha256-fc50e2fce95b24d82b4e185decb84e97fe75488bb84f5630bacc0a2c67758230",
+      "lastModelType": "classic",
+      "favorites": {}
+    },
+    "46511f19-5350-3902-9b3c-995cf5f37b9f": {
+      "lastSkinId": "sha256-fc50e2fce95b24d82b4e185decb84e97fe75488bb84f5630bacc0a2c67758230",
+      "lastModelType": "classic",
+      "favorites": {}
+    }
+  }
+}

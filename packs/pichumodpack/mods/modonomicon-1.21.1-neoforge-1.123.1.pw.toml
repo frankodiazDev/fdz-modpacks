@@ -1,0 +1,8 @@
+name = "modonomicon-1.21.1-neoforge-1.123.1"
+filename = "modonomicon-1.21.1-neoforge-1.123.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ced29058dfd33e294f06a3f000a14f53c91b33533ad71074a2855ca9a21b6ef9ae74ee88a0ff7583d29f9c84eddaa63e4b0754e585c84191063f1f226066053d"
+url = "https://cdn.modrinth.com/data/692GClaE/versions/B0Pncoub/modonomicon-1.21.1-neoforge-1.123.1.jar"

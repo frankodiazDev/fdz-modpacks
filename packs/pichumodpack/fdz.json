@@ -1,0 +1,33 @@
+{
+  "formato": 1,
+  "id": "pichumodpack",
+  "nombre": "PichuModpack",
+  "descripcion": "Modpack oficial del servidor PichuCraft.",
+  "icono": "icon.png",
+  "ram-minima-mb": 6144,
+  "ram-recomendada-mb": 6144,
+  "mundos": {
+    "politica": "primera-vez"
+  },
+  "servidor": {
+    "nombre": "PichuCraft",
+    "direccion": "pichucraft.fdzuniga.cl",
+    "direcciones-anteriores": [],
+    "direccion-publicada": "pichucraft.fdzuniga.cl"
+  },
+  "primera-vez": [
+    "options.txt"
+  ],
+  "forzar": [],
+  "excluir": [],
+  "incluir": [],
+  "oculto": false,
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "tipo": "neoforge",
+    "version": "21.1.266"
+  },
+  "notas": "Primera versión oficial para el servidor PichuCraft.",
+  "actualizado": "2026-12-09"
+}

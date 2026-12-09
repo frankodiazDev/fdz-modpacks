@@ -1,0 +1,8 @@
+name = "just_in_blacksmith-1.1.6-neoforge-1.21.1"
+filename = "just_in_blacksmith-1.1.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "a0f15af65ce41ac4e950c4fb412b64552ffaca2b037d9a720d5d49ffebe17d2a85f61966eb86b1f6da027fb116099377c3ee3a6a5d9a0f75da52d313adc1ea8f"
+url = "https://cdn.modrinth.com/data/oG8TmWic/versions/sLxf9vVk/just_in_blacksmith-1.1.6-neoforge-1.21.1.jar"

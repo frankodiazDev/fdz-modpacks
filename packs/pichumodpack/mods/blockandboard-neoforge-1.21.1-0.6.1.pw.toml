@@ -1,0 +1,12 @@
+name = "blockandboard-neoforge-1.21.1-0.6.1"
+filename = "blockandboard-neoforge-1.21.1-0.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ad3c8b8420a0fd6571094a890f620a3694a2f02c15feaa5fcbc2470fdaedfd0a3fc0301d6ced2adc478e7c6ca6ed60b67f22da0e2eb7d29875b2e9ef1e07cf43"
+url = "https://edge.forgecdn.net/files/9982/569/blockandboard-neoforge-1.21.1-0.6.1.jar"
+
+[update.curseforge]
+file-id = 9982569
+project-id = 1723034

@@ -1,0 +1,8 @@
+name = "CosmeticArmours - 1.6.0.2 - 1.21.1 - NeoForge"
+filename = "CosmeticArmours - 1.6.0.2 - 1.21.1 - NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "9a3a2fc0db04cfb63abe60293cc062f626cba43bc33fd603cd3c5106b7931ad04495d8c2d31c63563e3e786114c7fc7f314547946a0e4538dc9d98b9b7956bba"
+url = "https://cdn.modrinth.com/data/H3JIzTFR/versions/s61pZrP5/CosmeticArmours%20-%201.6.0.2%20-%201.21.1%20-%20NeoForge.jar"

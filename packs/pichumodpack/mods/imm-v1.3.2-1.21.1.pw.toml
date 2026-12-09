@@ -1,0 +1,8 @@
+name = "IMM v1.3.2-1.21.1"
+filename = "IMM v1.3.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "02270263654b03ce4506d0774f11a4e0c7b6b25298835dd6e2b9dc558c8729573582c72326d2c34fe0ec977058327a7d24d72024b735d752debddf00ed1b646c"
+url = "https://cdn.modrinth.com/data/D0BAyuxZ/versions/i00pqRHn/IMM%20v1.3.2-1.21.1.jar"
