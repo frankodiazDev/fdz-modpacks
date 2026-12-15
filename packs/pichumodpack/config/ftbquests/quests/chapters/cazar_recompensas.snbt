@@ -1,0 +1,537 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cazar_recompensas"
+	group: ""
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	id: "76D914E8A2BC035F"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:prismarine_crystals"
+			}
+			id: "07A79657E33CAA8F"
+			rewards: [
+				{
+					id: "01FB641A1DB52C1B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "05405C2B0745363F"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0460B0D2F9CDD457"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "036EDC8758DA2348"
+			rewards: [
+				{
+					id: "0F3A6DFACA4CC44A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "0BD9CFD71F7E408D"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0444C41C3D345048"
+				type: "custom"
+			}]
+			x: -4.2d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "0B3A202FD818DB95"
+			rewards: [
+				{
+					id: "05129801C79C17CD"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "059AC3B51D8E3CD3"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0F56E4FAE069DC99"
+				type: "custom"
+			}]
+			x: -1.4000000000000004d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "09984FEDBA85D2E2"
+			rewards: [
+				{
+					id: "0CB5E81896B2F1BF"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 16
+					id: "02662A25DE87D0CC"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "09E609EAE3DE6DA4"
+				type: "custom"
+			}]
+			x: 1.3999999999999986d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "0539D7DDEDD7864C"
+			rewards: [
+				{
+					id: "093366F678506FDA"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 4
+					id: "08D5D2B440F1CAC9"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0B7BDDE88C3F5BCB"
+				type: "custom"
+			}]
+			x: 4.199999999999999d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "06D23283C4A4C192"
+			rewards: [
+				{
+					id: "06378735C4E5B493"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 8
+					id: "033CEEDFA9E294A6"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "095A29F9B6215383"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "02923C80CC332569"
+			rewards: [
+				{
+					id: "0E7610B493DCAC47"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+				{
+					count: 12
+					id: "05D85D74427E0051"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "06155FCF1A1D576E"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "0BFD699B59741A45"
+			rewards: [
+				{
+					id: "0C4C966105198FFB"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+				{
+					count: 4
+					id: "08FB20CC11054F65"
+					item: {
+						count: 1
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0561A9B24941733E"
+				type: "custom"
+			}]
+			x: -4.2d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "086F0BD0FF2B4521"
+			rewards: [
+				{
+					id: "0AAB0C0AA5CA6609"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "0FEEB26203B2DB15"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0853AAAFA6F36B43"
+				type: "custom"
+			}]
+			x: -1.4000000000000004d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:lapis_lazuli"
+			}
+			id: "009F5BD973CC3A46"
+			rewards: [
+				{
+					id: "073B6A2EED7008A2"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "016A635D8D1C6D99"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "02006EDE50FBDE2D"
+				type: "custom"
+			}]
+			x: 1.3999999999999986d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "08056DCFA9658E63"
+			rewards: [
+				{
+					id: "0857CD102DD937C4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "063B1ACD567B7DFF"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0E80390C19613A70"
+				type: "custom"
+			}]
+			x: 4.199999999999999d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "0E19074C986F6028"
+			rewards: [
+				{
+					id: "05417E2885EC07B1"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "02613B7BD507FAC6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0E7C766ABF96E793"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 23.3d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "0E6EC73C29BE5AA3"
+			rewards: [
+				{
+					id: "0FE23F3647881C82"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 4
+					id: "0C2BC74DAC4FF129"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0BD3778BD80E5AE7"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 25.6d
+		}
+		{
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "0C564C7633E41EDF"
+			rewards: [
+				{
+					id: "06852DC6E3B94860"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 12
+					id: "01F3F174753F8169"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "02EE3FA4AADF196C"
+				type: "custom"
+			}]
+			x: -4.2d
+			y: 25.6d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "0A984B0569ABE3E2"
+			rewards: [
+				{
+					id: "0FCDD5E805E4B27D"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 4
+					id: "036E1DEA351B66A2"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "07D5D990FFBA5B63"
+				type: "custom"
+			}]
+			x: -1.4000000000000004d
+			y: 25.6d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "033C452A52CABF98"
+			rewards: [
+				{
+					id: "0854815FE88C9F00"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 4
+					id: "0FDC523109F6C563"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "081B5F20654DB5E1"
+				type: "custom"
+			}]
+			x: 1.3999999999999986d
+			y: 25.6d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "066E47682CE58A5F"
+			rewards: [
+				{
+					id: "0B835580FC487260"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 6
+					id: "00F59A7646257B87"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "0922D522A304C7FD"
+				type: "custom"
+			}]
+			x: 4.199999999999999d
+			y: 25.6d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "0C5EF8F997438B65"
+			rewards: [
+				{
+					id: "0F23152F2F2C91F8"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 6
+					id: "07FC4E76F9199927"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "040D43146AF754D5"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 25.6d
+		}
+	]
+}

@@ -594,7 +594,7 @@ hash = "bcda5d96b0fdeafc7966191dc5175621673456d75de9b869de0c65858d4aa40e"
 
 [[files]]
 file = "config/backpacked.backpack.toml"
-hash = "0a0d56272a93832efa20e8c8042c8562de437b57ef636e39c6f7dcf34a021acc"
+hash = "15982c6f92c0e34890abb4936e9e67c6871b164579aa02b39e152143456f5ff2"
 
 [[files]]
 file = "config/backpacked.client.toml"
@@ -618,7 +618,7 @@ hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "8d3f921c4dd6c2f992219c3242d889040efd3e16c33742ac6d143a68c61aef44"
+hash = "481009b11ee01605706c7ef394fb5d5446ae98fc62162fe786c00b33a5605482"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
@@ -653,10 +653,6 @@ file = "config/bountiful/bountiful.json"
 hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
 
 [[files]]
-file = "config/bountiful/errors.log"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/c2me.toml"
 hash = "4592344ee2b95c110f64d1ca1091d5b29a2ff9d896c4bdf58d7e03608c101131"
 
@@ -666,7 +662,7 @@ hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "67e08d55f567763db80b1378f3fd684b6b966a884b274e05e071f44dbd48180f"
+hash = "e3cf6973c96ac27892eec00661553b45121a6eb105a6b3488d6560cd86b74b2a"
 
 [[files]]
 file = "config/chloride-client.json"
@@ -859,6 +855,10 @@ hash = "458b1021022143ad3213af9bd7ea7ac1b1ef5f10e811ef2df5081719ec5791f5"
 [[files]]
 file = "config/defaultoptions-common.toml"
 hash = "a1d7ce1bf07d787b9468423697c89a096ed7198d2b74dd55f47b709adf76352a"
+
+[[files]]
+file = "config/diegesis-book.properties"
+hash = "bf08ad06f85d0544ae9fa88efe8af7a0b58b84178cf13fb22ca042cc7ce60f87"
 
 [[files]]
 file = "config/diorama-server.properties"
@@ -1173,8 +1173,12 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/cazar_recompensas.snbt"
+hash = "aa9b5979b14275ee0c6335121fa71367ff3e2755bb60e003ed6f405b9d79076d"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/misiones.snbt"
-hash = "04598486e71a7c9f03d2805055b68625c3a3cff421a3bb4b749a6076b70227e7"
+hash = "996265b484547d3ebb192fc78e5afd59c924947dcd2b28ce89a14dd3b695169f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1182,7 +1186,7 @@ hash = "5c9c058dd7074f1bd6c5f9b7241968288a384a08f97b8a960cdebf817ac4c7a8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fa117ce89233a1da42a615bc0f05088e1e4e8ace68eed4387e4b88ac91c33787"
+hash = "a1661e381437c0c422a6f8d61c5626054271215d59945fe4a5a681dba0147c54"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1214,7 +1218,11 @@ hash = "a541f3b5e9e57ac2c2238fc96dc5c7c83546825d0ebbdb98e4e311a0b9517aeb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "ff778ff723c8c1fdd223054cfcf98a3dc3157989f6fce78d438010313a2d4c17"
+hash = "183aae49f5e6f0cf15de0a0d07b4235db83db3a745655b4b5860430513e70ade"
+
+[[files]]
+file = "config/handson_fishing-server.toml"
+hash = "92daac065918204963de90da66096ea2a75cc79916b52883f19cb9f110a9c72f"
 
 [[files]]
 file = "config/imb-client.toml"
@@ -1262,7 +1270,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "86840d8a2d626055a46e0050771a79a5e83965bcc5a4906de44131847231639b"
+hash = "6d6f6e903d16d9c87d3c4b111723e32cbe4970e1a611fc87d41fc14295af2f18"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -1382,7 +1390,7 @@ hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "2862c8c632d0421aa0502b34a91a7f5ee3bb2ca208985204f33bd3c70beb429d"
+hash = "539bb773e76926ed49550aad77e13d82bb8c01028ef61573b969d8806ef6025b"
 
 [[files]]
 file = "config/limitedchunks.json"
@@ -1526,7 +1534,7 @@ hash = "e286af55450dac89c947378d70e24e5395683eff79cee29a200cfa10a2660b9a"
 
 [[files]]
 file = "config/paraglider-common.toml"
-hash = "e93dd2a534776ec2c7dbcadc1d865441bb72d68cc2d90cc672263f1b2d12a26b"
+hash = "09150f44171f177972d96df53a7c953191c183a6568fbf31e352b6409d410c4c"
 
 [[files]]
 file = "config/paraglider-player-states.toml"
@@ -1614,7 +1622,7 @@ hash = "9d3d854630fa12d6f4ddf124c00c0e0b3578c792bc97fde7b58df19fe09b5c47"
 
 [[files]]
 file = "config/quickskin-client.json"
-hash = "76834a762cef45d397b9c78914c4fe8c3374bbee0f1ec469d0edcdc734c9b539"
+hash = "9ac5299452ca8c7e810387c9d379beafbc4bc41f3d650a22cbc1fd6533237e4e"
 
 [[files]]
 file = "config/quickskin-nicknames.txt"
@@ -1654,11 +1662,11 @@ hash = "05ba30503f841754cf91345b7effb275d8914192b48bf12050e0c853de16f0a5"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "47179a0d72bac0db3ca75f2a339a54b635c1fa8d23ebb46a127e717eb1854d46"
+hash = "8f84e372bc1f78283c2a050406600ff19252cd458f086c817977b107dc42adb1"
 
 [[files]]
 file = "config/RuOK.toml"
-hash = "3488081a0a1a934f03c748d1a5f84e73ee509a89cb0637007abcb171ca9114e3"
+hash = "0cd23c349411f1b47853afb32f7715bac28bbfbc3fbf2999a715c2bc53978cab"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -1686,7 +1694,7 @@ hash = "73e163ebe285bc1b02144d30ac3ae5c209a075b05050366edf38e523824d7a0d"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "8008e893ea3998e6a3b3992dba5c64ced78ab56458089fedd70a6d928bf3339c"
+hash = "a44f09047accf459ade4aa4669f272118df5332e5a3853a375042d16d54b35a7"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -1798,11 +1806,11 @@ hash = "a5d75697b44476b81a5abdfa2686a9300d6e619a2573a84541de1639874a4487"
 
 [[files]]
 file = "config/tombstone-common.toml"
-hash = "79af0b364c3ac2cd80f29bb3fe2fb3f2fde4712a5599ef3aa9600a6aafb49e6a"
+hash = "6c6575d1300922bf1016da9baafba2bdd1f3b1b940659d86bb01217d1fec8e06"
 
 [[files]]
 file = "config/tombstone-server.toml"
-hash = "aa35cb71a908b8ce7d8547c8581ab831c1469edade5980ef9a99d67ed557c93f"
+hash = "42bc6c6be47097b24dfe85f92ee488f310ec0272d91b0692ecf6f7df4218c221"
 
 [[files]]
 file = "config/tombstone/loottables/tombstone-pool-abandoned_grave.json"
@@ -1965,10 +1973,6 @@ file = "kubejs/assets/pack/lang/es_mx.json"
 hash = "0e0c09ce2d5a78349c8b1207cf301e4dff6957b0f6aea5d655cd5ba81ee1c9ea"
 
 [[files]]
-file = "kubejs/client_scripts/diorama_minimapa.js"
-hash = "6513b33e390bf2a92f26691715d055f481e0bc5ee49e1a357133354f0989815c"
-
-[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
@@ -1995,6 +1999,26 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "f08527dd5a9ce0f2e65ae7cb7fa7a07143ba4330177d599bd6591443b89e4a01"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/armorer.json"
+hash = "8e6a26417e497e5e11f332316aeee43661918b3a20d849acfb16a755ac96405f"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/pichucraft_caza_ignis.json"
+hash = "90aa01f8f54989ec9acf14d829769a149fccfbefc5d355d7abf44be9770c1b75"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/toolsmith.json"
+hash = "8d38e66bcda56bf3f6ab0deff76e9df93ca7728b63ca5c4e3b7ab4b838246422"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/bountiful/pichucraft_caza_ignis_objs.json"
+hash = "0ff24c08a222bb40f8ac30b5434a2165edc535f410e3f05f32e464e4c1928e5b"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/bountiful/pichucraft_caza_ignis_rews.json"
+hash = "9742d9f61104e14aded1df541380c89a6923c24e87f272d3f0adc048314c06d4"
 
 [[files]]
 file = "kubejs/data/endrem/loot_table/minecraft/chests/abandoned_mineshaft.json"
@@ -2069,6 +2093,14 @@ file = "kubejs/data/just_in_blacksmith/jib_materials/upgrade_materials.json"
 hash = "aefe72a9275dec8718ee6901a1f0411f50a9258f81c422757da3abd588d0e2ed"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/bounties/smithstone.json"
+hash = "d63b8d9ccdd98c4b427b19aef2ddb11682e3e52c236bfe062d9d1b659475409a"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/pichucraft_smithstones.json"
+hash = "8924ebb92211def82422e93c593690826f8b2fdb69c13ea144b15cf71ab7ba55"
+
+[[files]]
 file = "kubejs/data/pack_aldeanos/default_villager_trades/armorer.json"
 hash = "9a6658b12dd265316f334c038180be1258411eaed6dbfe72b1c7ba1e1c42adae"
 
@@ -2129,12 +2161,20 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/server_scripts/aviso_cambios.js"
+hash = "315e479155fb35c924a9a8fe4fc576e20147072814fb4bb810bfc7335ba9320c"
+
+[[files]]
 file = "kubejs/server_scripts/block_and_board.js"
 hash = "d93edfa9f2538904a1d7dd423c7c144e66651aa0e269db1ddd3145db7560676b"
 
 [[files]]
 file = "kubejs/server_scripts/field_guide.js"
 hash = "4dda9704f6f8f0e17b25e903a1db152335789ba681397633ecd6fb4950837a8d"
+
+[[files]]
+file = "kubejs/server_scripts/inventory_use_maderas.js"
+hash = "fe27fdd8c7c319becffabb2c4850e7d32bc694ee84b62537a9385212aa5fc5b2"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -2149,6 +2189,10 @@ file = "kubejs/server_scripts/misiones_completadas.js"
 hash = "7f912f128aab00545e09d79aa0765097aa4a80c1f4c3584259b6e985b790bf47"
 
 [[files]]
+file = "kubejs/server_scripts/misiones_jefes.js"
+hash = "4a6f78398b55db333c55f4bb4b39d41d8885273a80cb3694fd8f05f486500728"
+
+[[files]]
 file = "kubejs/server_scripts/ojos_loot_recetas.js"
 hash = "db4b23a37edb3294b3d3aef972e2c79fc060c822b812bf3a91b0691ed44f9d48"
 
@@ -2158,7 +2202,15 @@ hash = "a32a4b47000b928191fe6dcba193dccbff4e739ec9daa418c88cdfd7bd2705d4"
 
 [[files]]
 file = "kubejs/server_scripts/progresion_jefes.js"
-hash = "d48c15a11a2dfdf0e842dc0df5ee74ea097a4b6e57de55b772dd526c2ef53afa"
+hash = "a507673d97c79a6651a149d24dbc1bd1272c92ee6eea4d8d66fb45d8871eb96f"
+
+[[files]]
+file = "kubejs/server_scripts/refuerzo_jefes.js"
+hash = "4c38c7588af8903285ae036f91dc6c5c054bb790879aeb516e5820582feeac27"
+
+[[files]]
+file = "kubejs/server_scripts/smithstones_recetas.js"
+hash = "3246fe8e6e7ca8d3a44a6629d2f86e5bb43f8b5bb766f66f395dd1bc69e7de87"
 
 [[files]]
 file = "kubejs/server_scripts/tablero_misiones.js"
@@ -2472,6 +2524,11 @@ hash = "11783d5e9e6168a0b023d12a8368ac64c59387b4c5924d88f885f3d660977027"
 metafile = true
 
 [[files]]
+file = "mods/createemi-1.21.1-1.0.1.pw.toml"
+hash = "3373c9a2d45acd7e490c8e71f401193844a83b5574b914f56b06f548ac76aaed"
+metafile = true
+
+[[files]]
 file = "mods/creategoggles-1.21.1-6.1.1--neoforge.pw.toml"
 hash = "13dac7af94f2b1998962708dccb7a444e4100251bbb37f0bfd9c6af498f9a078"
 metafile = true
@@ -2507,6 +2564,11 @@ hash = "e4feaef366b0d34f24dd0299eb1f347a360c799135cb40eb0bbc7b8d5a1aecc6"
 metafile = true
 
 [[files]]
+file = "mods/deck_the_fir-neoforge-1.21.1-1.0.0.pw.toml"
+hash = "a1a6586d0d99f13d1e9ef177d6d83e6f54559c64c811a67711dd05d8255ea61a"
+metafile = true
+
+[[files]]
 file = "mods/default_skill_trees-1.1.pw.toml"
 hash = "f0c7064ab6355b48fcf84185b4c0e9defb3315908bc38e927098b861a1c8355f"
 metafile = true
@@ -2517,8 +2579,8 @@ hash = "ba4f6d1a4b7b60e9a1ce916111d6617f558345d4c7325a133953b132692bfd88"
 metafile = true
 
 [[files]]
-file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.15.pw.toml"
-hash = "471fabb28da995ef4c6b674e70af77f9cdc1764db7c4b8fa791dcdd7a89d6212"
+file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.25.pw.toml"
+hash = "b10b169cfa324589baae5c4d6cdad15e652d11fc8bfd2d551669b61fc0c3fd29"
 metafile = true
 
 [[files]]
@@ -2737,13 +2799,18 @@ hash = "8f955658522946a4c10fd7f8b86006922889b57d8ba1da096bb7a44ee56a8d39"
 metafile = true
 
 [[files]]
-file = "mods/handson_delight-neoforge-1.21.1-1.6.1.pw.toml"
-hash = "9f8baf353552edb89c2fbb34fdb3f686cad48c00f10bf99031092a16dd1d58a6"
+file = "mods/handson_delight-neoforge-1.21.1-1.10.0.pw.toml"
+hash = "2002438832c76f6ea57d5e0807572e9b309594b3e838a887f624e08db3be885c"
 metafile = true
 
 [[files]]
-file = "mods/handson_furniture-neoforge-1.21.1-1.2.1.pw.toml"
-hash = "e04a5cd462ad0cbfc8f8a9dd32ca3719b3187d4eb2755539f675878fb94d1ea6"
+file = "mods/handson_fishing-neoforge-1.21.1-1.1.4.pw.toml"
+hash = "66010528cfa65eea0682f28c7375aa47f37d82e6163ffd09b36bb114b9f3f007"
+metafile = true
+
+[[files]]
+file = "mods/handson_furniture-neoforge-1.21.1-1.3.1.pw.toml"
+hash = "42c4bfa5a1b3dd072cff2a630507934284461d150355d450a04f3055f0a2ecc4"
 metafile = true
 
 [[files]]
@@ -2847,8 +2914,8 @@ hash = "45ba048e3309a502bb19ca894f91daad0b510de4a8586dde248b9cc80319eec3"
 metafile = true
 
 [[files]]
-file = "mods/just_in_blacksmith-1.1.6-neoforge-1.21.1.pw.toml"
-hash = "0a7fd1bf6b33342b77de3263d29875f3a91d7cef329410ba77d2acf5e999bd05"
+file = "mods/just_in_blacksmith-1.1.8-neoforge-1.21.1.pw.toml"
+hash = "6037b9ac17c3ba4a514217638cceece1211c5d82f6586e318ad1a8f4a95dca83"
 metafile = true
 
 [[files]]
@@ -3378,5 +3445,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f670a4697d4a7178b8479cb1b5e23809ecca0497e19498dac9209abe2991b885"
+hash = "f750fae27865155c5c123b37e2f21e6fbd0e4ddd927216fb3df5dfb7b98b4286"
 preserve = true

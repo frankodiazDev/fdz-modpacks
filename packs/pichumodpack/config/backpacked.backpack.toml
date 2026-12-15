@@ -3,7 +3,7 @@
 	# The maximum amount of backpacks that can be equipped by a player. This will determine
 	# how many slots will appear when opening the "Equipped Backpacks" menu.
 	# Valid range: 1 to 9 (inclusive)
-	maxEquipable = 1
+	maxEquipable = 2
 	# If enabled, backpacks will stay equipped on the player after death (same as the
 	# keepInventory game rule). Please note that this will make the Recall augment
 	# effectively useless.

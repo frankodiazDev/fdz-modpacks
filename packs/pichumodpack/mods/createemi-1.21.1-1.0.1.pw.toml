@@ -1,0 +1,12 @@
+name = "createemi-1.21.1-1.0.1"
+filename = "createemi-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "b5a27eca54ae3a18803a58284441b55cdfddc354158fe544d18f9ac27b7933d8292f2a7453f545bafea5436ebc730b6ca835a8b6b9bd762e81be4a631514d06a"
+url = "https://edge.forgecdn.net/files/10172/587/createemi-1.21.1-1.0.1.jar"
+
+[update.curseforge]
+file-id = 10172587
+project-id = 1861246

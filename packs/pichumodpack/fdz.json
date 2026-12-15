@@ -19,15 +19,18 @@
     "options.txt"
   ],
   "forzar": [],
-  "excluir": [],
+  "excluir": [
+    "config/bountiful/errors.log",
+    "kubejs/server_scripts/bosstest_probe.js"
+  ],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Primera versión oficial para el servidor PichuCraft.",
-  "actualizado": "2026-12-09"
+  "notas": "Nuevas misiones de cazarrecompensas, ajustes a los jefes, integración de Create con EMI y nuevos complementos de pesca y decoración.",
+  "actualizado": "2026-12-15"
 }

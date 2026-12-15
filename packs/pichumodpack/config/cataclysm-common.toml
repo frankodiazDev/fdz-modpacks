@@ -590,11 +590,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 1.25
+			health_multiplier = 1.5
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 1.3
+			attack_multiplier = 2
 
 		[mobs.ignis.cap_config]
 			#Damage Cap
@@ -628,11 +628,11 @@
 		#Ashen Breath Damage
 		# Default: 4.0
 		# Range: 0.0 ~ 1000000.0
-		ashen_breath_damage = 4.0
+		ashen_breath_damage = 6.0
 		#Blazing Bone Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		blazing_bone_damage = 5.0
+		blazing_bone_damage = 7.0
 
 		[mobs.ignited_revenant.combat_config]
 			#Scale mob health by this value

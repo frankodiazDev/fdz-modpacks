@@ -1,0 +1,8 @@
+name = "handson_furniture-neoforge-1.21.1-1.3.1"
+filename = "handson_furniture-neoforge-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "fe9f021713bd49385779b7a8c9b2712145c2f6fe93400317b0b27bccbaa425872c69556ee97ca7a8efa34956b742f9d4cdaf11a0f1e1b7f116ee54fd0b9269a1"
+url = "https://cdn.modrinth.com/data/UiRHWODK/versions/vcK9Z4h5/handson_furniture-neoforge-1.21.1-1.3.1.jar"

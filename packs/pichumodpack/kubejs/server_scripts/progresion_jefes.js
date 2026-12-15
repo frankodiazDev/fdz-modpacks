@@ -66,6 +66,11 @@ EntityEvents.afterHurt(event => {
   if (!attacker) return
 
   const data = boss.persistentData
+  const now = Date.now()
+  if (now - data.getDouble('pack_last_hit') > FIGHT_TIMEOUT_MS) {
+    data.remove('pack_participants') // pelea nueva: descarta participantes de la pelea anterior
+    data.putInt('pack_max_players', 0)  // fuerza el recálculo
+  }
   const participants = data.getCompound('pack_participants')
   const name = attacker.username
   if (!participants.getBoolean(name)) {
@@ -73,10 +78,6 @@ EntityEvents.afterHurt(event => {
     data.put('pack_participants', participants)
   }
 
-  const now = Date.now()
-  if (now - data.getDouble('pack_last_hit') > FIGHT_TIMEOUT_MS) {
-    data.putInt('pack_max_players', 0)  // pelea nueva: fuerza el recálculo
-  }
   data.putDouble('pack_last_hit', now)
 
   const count = playersInFight(boss)

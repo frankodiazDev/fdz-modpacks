@@ -141,8 +141,8 @@ mob-spawning:
       spawn-interval: 1
 
     - category: 'CREATURE'
-      mobcap: 10
-      spawn-interval: 400
+      mobcap: 13
+      spawn-interval: 308
 
     - category: 'AMBIENT'
       mobcap: 15

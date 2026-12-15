@@ -218,9 +218,9 @@
 #Allows to enable special events
 [special_events]
 	#Allows Halloween [false/true|default:true]
-	allow_halloween = true
+	allow_halloween = false
 	#Allows Christmas [false/true|default:true]
-	allow_christmas = true
+	allow_christmas = false
 	#Allows Spring Bloom [false/true|default:true]
 	allow_spring_bloom = true
 	#Allows you to set a Special Event as permanent [NONE/HALLOWEEN/CHRISTMAS/SPRING_BLOOM|default:NONE]

@@ -1,0 +1,11 @@
+{
+  "objectives": ["pichucraft_caza_ignis_objs"],
+  "rewards": ["pichucraft_caza_ignis_rews"],
+  "requires": ["just_in_blacksmith"],
+  "replace": false,
+  "name": "Encargo de herrería",
+  "canSpawn": false,
+  "canReveal": true,
+  "canWanderBuy": false,
+  "linkedProfessions": []
+}

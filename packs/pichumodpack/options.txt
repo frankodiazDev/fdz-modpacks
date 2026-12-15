@@ -58,7 +58,7 @@ chatLineSpacing:0.0
 textBackgroundOpacity:0.5
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:true
+advancedItemTooltips:false
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -287,15 +287,15 @@ key_key.irons_spellbooks.spell_quick_cast_13:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
-soundCategory_master:1.0
+soundCategory_master:0.24668874172185432
 soundCategory_music:0.04225352112676056
 soundCategory_record:0.5070422535211268
-soundCategory_weather:0.5035211267605634
+soundCategory_weather:0.028169014084507043
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
 soundCategory_player:1.0
-soundCategory_ambient:0.4014084507042254
+soundCategory_ambient:0.15492957746478872
 soundCategory_voice:1.0
 modelPart_cape:true
 modelPart_jacket:true

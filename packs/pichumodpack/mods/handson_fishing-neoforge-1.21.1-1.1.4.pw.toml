@@ -1,0 +1,12 @@
+name = "handson_fishing-neoforge-1.21.1-1.1.4"
+filename = "handson_fishing-neoforge-1.21.1-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "446d2aaa69fe154924d0e4a72ae808743ba92bb2d2f77586c0f6edded76df50d2ffbb4492d6c90ff88bc51d77a6b143085b3128d8fb32951c08ede62dd266d6f"
+url = "https://edge.forgecdn.net/files/10237/359/handson_fishing-neoforge-1.21.1-1.1.4.jar"
+
+[update.curseforge]
+file-id = 10237359
+project-id = 1845118

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "just_in_blacksmith:life_steal_smithstone",
+    "just_in_blacksmith:crit_chance_smithstone",
+    "just_in_blacksmith:crit_damage_smithstone",
+    "just_in_blacksmith:attack_knockback_smithstone",
+    "just_in_blacksmith:attack_smithstone",
+    "just_in_blacksmith:attack_speed_smithstone"
+  ]
+}
