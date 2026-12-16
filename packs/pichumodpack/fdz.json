@@ -4,7 +4,7 @@
   "nombre": "PichuModpack",
   "descripcion": "Modpack oficial del servidor PichuCraft.",
   "icono": "icon.png",
-  "ram-minima-mb": 6144,
+  "ram-minima-mb": 4096,
   "ram-recomendada-mb": 6144,
   "mundos": {
     "politica": "primera-vez"
