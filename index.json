@@ -16,14 +16,14 @@
       "nombre": "PichuModpack",
       "descripcion": "Modpack oficial del servidor PichuCraft.",
       "icono": "icon.png",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minecraft": "1.21.1",
       "loader": {
         "tipo": "neoforge",
         "version": "21.1.266"
       },
-      "actualizado": "2026-12-15",
-      "notas": "Nuevas misiones de cazarrecompensas, ajustes a los jefes, integración de Create con EMI y nuevos complementos de pesca y decoración."
+      "actualizado": "2026-12-18",
+      "notas": "Se añaden maniquíes de entrenamiento, se ajusta el refuerzo de jefes y se actualizan los textos de misiones y los encantamientos para katanas y espadones. RAM mínima: 4 GB."
     },
     {
       "id": "prueba-oculto",

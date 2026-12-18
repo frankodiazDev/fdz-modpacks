@@ -618,7 +618,7 @@ hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "481009b11ee01605706c7ef394fb5d5446ae98fc62162fe786c00b33a5605482"
+hash = "f6f68123fe14f4f77a941a76f86d428074a4e4f43048a00a710090920510bb89"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
@@ -662,7 +662,7 @@ hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "e3cf6973c96ac27892eec00661553b45121a6eb105a6b3488d6560cd86b74b2a"
+hash = "79a8e7a70d97c5690b208e31efe49da0fb998716a48787f7cea37d8cc1b271c4"
 
 [[files]]
 file = "config/chloride-client.json"
@@ -867,6 +867,14 @@ hash = "f8de8e808fc30aea5189ef0490f7c399d56188ccfb1d7f1321bb16d669d349d6"
 [[files]]
 file = "config/dragonfight.json"
 hash = "26857e8aa22a1f8f8d9eab3e4c55a25f4bb9b0ba9d10cdb4981984611bdf2755"
+
+[[files]]
+file = "config/dummmmmmy-client.toml"
+hash = "83a8e36c6379b1ffb35d9757e28df9c179261ac065d02241caddfe590efc6292"
+
+[[files]]
+file = "config/dummmmmmy-common.toml"
+hash = "9867888efe0d40714c8ba340f7310a7a5b7bcfcc2e31ebb9d299bbae86a68b51"
 
 [[files]]
 file = "config/easy_mob_spawn_control-client.toml"
@@ -1186,7 +1194,7 @@ hash = "5c9c058dd7074f1bd6c5f9b7241968288a384a08f97b8a960cdebf817ac4c7a8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a1661e381437c0c422a6f8d61c5626054271215d59945fe4a5a681dba0147c54"
+hash = "3f1d8bc58055a5286ca5859f386bbec31e66ac257b24a3f2511203fabb95e936"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1218,7 +1226,7 @@ hash = "a541f3b5e9e57ac2c2238fc96dc5c7c83546825d0ebbdb98e4e311a0b9517aeb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "183aae49f5e6f0cf15de0a0d07b4235db83db3a745655b4b5860430513e70ade"
+hash = "833662691e347e95e1d78402f48c40cce98377cff72183a661d0c78f0a80d1c3"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -1270,7 +1278,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "6d6f6e903d16d9c87d3c4b111723e32cbe4970e1a611fc87d41fc14295af2f18"
+hash = "4a64a8ca0976119b4513d7890fcbdb7ec14e102a4aa8e0074dd43cb32fec5531"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -1390,7 +1398,7 @@ hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "539bb773e76926ed49550aad77e13d82bb8c01028ef61573b969d8806ef6025b"
+hash = "861eaf45049db3dbedbcb96c9bd354a14d40c838d05194f91ad961627d83eb16"
 
 [[files]]
 file = "config/limitedchunks.json"
@@ -1662,11 +1670,11 @@ hash = "05ba30503f841754cf91345b7effb275d8914192b48bf12050e0c853de16f0a5"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8f84e372bc1f78283c2a050406600ff19252cd458f086c817977b107dc42adb1"
+hash = "f1356c4f44290f480649e75b2c2b1a231b056b5fd9c2ce9e0a4249e67b491c8d"
 
 [[files]]
 file = "config/RuOK.toml"
-hash = "0cd23c349411f1b47853afb32f7715bac28bbfbc3fbf2999a715c2bc53978cab"
+hash = "9fa2ac550dde7369c8cf2903e4bb27ef67f2400a275d08fc29ffd6ee48bd5b10"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -2097,6 +2105,10 @@ file = "kubejs/data/kubejs/loot_table/bounties/smithstone.json"
 hash = "d63b8d9ccdd98c4b427b19aef2ddb11682e3e52c236bfe062d9d1b659475409a"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/sharp_weapon.json"
+hash = "3a5672fe48b10027b566f79819f7633959992bcd3cfbdf4de76379f30056bea2"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/item/pichucraft_smithstones.json"
 hash = "8924ebb92211def82422e93c593690826f8b2fdb69c13ea144b15cf71ab7ba55"
 
@@ -2206,7 +2218,7 @@ hash = "a507673d97c79a6651a149d24dbc1bd1272c92ee6eea4d8d66fb45d8871eb96f"
 
 [[files]]
 file = "kubejs/server_scripts/refuerzo_jefes.js"
-hash = "4c38c7588af8903285ae036f91dc6c5c054bb790879aeb516e5820582feeac27"
+hash = "bd61099b15422125fefa0bcf9fb5c0810c7a2d5bc222beecf5a6e4a7defff786"
 
 [[files]]
 file = "kubejs/server_scripts/smithstones_recetas.js"
@@ -2591,6 +2603,11 @@ metafile = true
 [[files]]
 file = "mods/dragonfight-1.21.1-5.1.pw.toml"
 hash = "579709270a5fcc401bd3d4db257bb2b881ee14fad68450ac532f31582724b5f9"
+metafile = true
+
+[[files]]
+file = "mods/dummmmmmy-1.21-2.1.2-neoforge.pw.toml"
+hash = "b96e0fc43fc234db29cf56af0b8fcce2f9058e31051c25763962e0fffeba6616"
 metafile = true
 
 [[files]]
