@@ -4,7 +4,7 @@
   "nombre": "PichuModpack",
   "descripcion": "Modpack oficial del servidor PichuCraft.",
   "icono": "icon.png",
-  "ram-minima-mb": 4096,
+  "ram-minima-mb": 2560,
   "ram-recomendada-mb": 6144,
   "mundos": {
     "politica": "primera-vez"
@@ -25,12 +25,12 @@
   ],
   "incluir": [],
   "oculto": false,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft": "1.21.1",
   "loader": {
     "tipo": "neoforge",
     "version": "21.1.266"
   },
-  "notas": "Se añaden maniquíes de entrenamiento, se ajusta el refuerzo de jefes y se actualizan los textos de misiones y los encantamientos para katanas y espadones. RAM mínima: 4 GB.",
-  "actualizado": "2026-12-18"
+  "notas": "RAM mínima reducida de 4 GB a 2,5 GB. RAM recomendada: 6 GB.",
+  "actualizado": "2026-12-19"
 }
