@@ -1,0 +1,32 @@
+#World generation acceleration settings.
+#These options are read early during Mixin startup and require a game/server restart to take effect.
+#Explicit JVM flags (-Dforgerust.worldgen.enabled / -Dforgerust.worldgen.parallel) take precedence if set.
+[worldgen]
+	#Master switch for all ForgeRust world generation optimizations (noise, climate, aquifer, and parallel chunk generation). Requires restart.
+	enabled = true
+	#Enable parallel region-locked chunk generation workers. Disable while isolating worldgen mod conflicts. Requires restart.
+	parallelWorldGen = true
+
+#Saved chunk loading, region I/O, and chunk streaming settings.
+#Changes apply on config load/reload. Explicit JVM -D flags take precedence if set.
+[chunkLoading]
+	#Enable pooled Zlib region decompression and compression for .mca files. Auto-disabled if C2ME is present.
+	fastRegionCodec = true
+	#Enable parallel off-thread decoding of saved .mca region chunks. Requires fastRegionCodec=true.
+	parallelRegionRead = true
+	#Enable direct NBT-to-PalettedContainer chunk section decoder bypassing codec overhead.
+	fastChunkDecode = true
+	#Enable adaptive chunk streaming for local singleplayer connections and dedicated server login/pressure pacing.
+	adaptiveChunkStream = true
+
+#Server and integrated-server memory optimization settings.
+[memory]
+	#Compact idle loaded chunk sections into off-heap/compressed storage to reduce heap usage.
+	coldChunkCompaction = true
+	#Automatically tune manageable HotSpot G1GC options at runtime (MinHeapFreeRatio=15, MaxHeapFreeRatio=25, G1PeriodicGCInterval=30000) when not overridden by JVM flags so unused committed heap is returned to the OS without lag.
+	adaptiveG1HeapUncommit = true
+
+#Dedicated server networking optimization settings.
+[network]
+	#Batch large dedicated-server entity tracker movement broadcasts per Netty event loop.
+	batchTrackerBroadcasts = true

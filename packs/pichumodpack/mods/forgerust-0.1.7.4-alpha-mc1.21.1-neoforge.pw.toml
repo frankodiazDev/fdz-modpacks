@@ -1,0 +1,12 @@
+name = "forgerust-0.1.7.4-alpha-mc1.21.1-neoforge"
+filename = "forgerust-0.1.7.4-alpha-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "c93699d3d8ace111c2bf6b21f01e58d72f02204faf77390e70e6aa4057264b4d7eb915b45d24ce81a29b57587cfb89e6ae5d1997ff828c49bcaa26ebe9e1fea8"
+url = "https://edge.forgecdn.net/files/10334/631/forgerust-0.1.7.4-alpha-mc1.21.1-neoforge.jar"
+
+[update.curseforge]
+file-id = 10334631
+project-id = 1818811

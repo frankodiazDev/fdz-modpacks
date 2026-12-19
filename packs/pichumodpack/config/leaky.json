@@ -1,7 +1,7 @@
 {
   "improveItemPerformance": {
     "desc:": "Improves item entiy performance, significantly reduing their overhead. default: true",
-    "improveItemPerformance": true
+    "improveItemPerformance": false
   },
   "highlightitems": {
     "desc:": "Choose if nearby reported stacked item entities should be glowing, default: true",

@@ -618,7 +618,7 @@ hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "f6f68123fe14f4f77a941a76f86d428074a4e4f43048a00a710090920510bb89"
+hash = "2f5b1d5e805a35b007c17bafbfd4b210f24afb7102c114f08223823f698078b8"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
@@ -654,7 +654,7 @@ hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "4592344ee2b95c110f64d1ca1091d5b29a2ff9d896c4bdf58d7e03608c101131"
+hash = "cf5146e4543d62ce589b949872ac6a4df9e454c4674e3f6c4e5aca1df0434a68"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -1165,6 +1165,14 @@ file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
+file = "config/forgerust-client.toml"
+hash = "2c51a6efeb7034c82eb7c9ab6ce26734f3ebf19e04dfb0e7196dbf06e5f2fe95"
+
+[[files]]
+file = "config/forgerust-common.toml"
+hash = "d4d9f1c1d0bf5dde337596f9e1232a09dadab4b39505634a67974ac63492e1a3"
+
+[[files]]
 file = "config/ftblibrary-client.snbt"
 hash = "cc13e70fab7639c7383915088da21575b343eccbc9f2619a6a13fba5f3f89f95"
 
@@ -1226,7 +1234,7 @@ hash = "a541f3b5e9e57ac2c2238fc96dc5c7c83546825d0ebbdb98e4e311a0b9517aeb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "833662691e347e95e1d78402f48c40cce98377cff72183a661d0c78f0a80d1c3"
+hash = "25f459e35ba6c0d7b4b820a607384d6120c9df0c9ffaefc0f8200ef605ad8ca7"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -1278,7 +1286,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "4a64a8ca0976119b4513d7890fcbdb7ec14e102a4aa8e0074dd43cb32fec5531"
+hash = "68bf44b428ce79b6b03e4f5295bee83c2c9c5c382e2b2e67fc88146b836e0c4d"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -1390,7 +1398,7 @@ hash = "fee33166a6d2eeb63af9f633dd0037b3951ac18a4fcfc530b95fbcdb2abd890f"
 
 [[files]]
 file = "config/leaky.json"
-hash = "ad988e8c437867dc1cfad16ca0b37484bca8abecf4fdacc69f6d398504ab1174"
+hash = "c9b778a032a2f4a13c7203637cd9b015ec8655be7046a80feb03539f3dfec289"
 
 [[files]]
 file = "config/letmedespawn.json"
@@ -1398,7 +1406,7 @@ hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "861eaf45049db3dbedbcb96c9bd354a14d40c838d05194f91ad961627d83eb16"
+hash = "cdc13a1dbe2bc77e4ee38976608147817585a2a484aa899883d11b91c7c09965"
 
 [[files]]
 file = "config/limitedchunks.json"
@@ -1670,11 +1678,11 @@ hash = "05ba30503f841754cf91345b7effb275d8914192b48bf12050e0c853de16f0a5"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "f1356c4f44290f480649e75b2c2b1a231b056b5fd9c2ce9e0a4249e67b491c8d"
+hash = "b95da920cdda3d1c18f2ad430a7cf8384ffcf2383366e00a4ad0f7bdd6db17bf"
 
 [[files]]
 file = "config/RuOK.toml"
-hash = "9fa2ac550dde7369c8cf2903e4bb27ef67f2400a275d08fc29ffd6ee48bd5b10"
+hash = "934c2c9f53ae88f9538eb05c4b087813d7afed9e44f91061a7f61db22483ad40"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -1750,7 +1758,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "ade679c5cadd4b9d2dce255f05b75c2f3d2c7611d70e8c16821e388fb8133021"
+hash = "47562f355b6d0135ae5f1f08a973d4ec82d7401c0d0793c23b324ab97c8c58ab"
 
 [[files]]
 file = "config/spark/activity.json"
@@ -2736,6 +2744,11 @@ hash = "97e6bd219024084fa089b14cb27c7156c5d6e8605631d13980695bd5a40bbc39"
 metafile = true
 
 [[files]]
+file = "mods/forgerust-0.1.7.4-alpha-mc1.21.1-neoforge.pw.toml"
+hash = "984237f482e8a2e99a2d80b0dde3e515585539652a53de6f26cb410da0dc13b6"
+metafile = true
+
+[[files]]
 file = "mods/fragmentum-5.4.0-1.21.1-neoforge.pw.toml"
 hash = "1083aef8f8cab47d7809cb0c5532f3a0eace9b86e9c1a17a2073446f5f4d5e87"
 metafile = true
@@ -3462,5 +3475,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f750fae27865155c5c123b37e2f21e6fbd0e4ddd927216fb3df5dfb7b98b4286"
+hash = "7582f60c274fcd84089a794d3201a47727e295feabe0cdb5194c0bceb99c3c94"
 preserve = true

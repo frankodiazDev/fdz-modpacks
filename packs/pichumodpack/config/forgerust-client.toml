@@ -1,0 +1,22 @@
+[rendering]
+	#Legacy master switch for leaf face culling. False disables all ForgeRust leaf culling.
+	cullInteriorLeafFaces = true
+	#OFF uses normal rendering. HIDDEN culls backed leaf faces. SOLID moves enclosed leaves to the opaque layer. HOLLOW drops shared leaf faces.
+	#Allowed Values: OFF, HIDDEN, SOLID, HOLLOW
+	leafCullingMode = "HOLLOW"
+	#Enable lock-free client text width caching and LTR fast-path (auto-disabled with ModernUI/Caxton).
+	fastTextCache = true
+	#Use native sub-millisecond frame pacer for FPS cap (disabled by default to preserve GLFW event wait).
+	preciseFramePacer = false
+	#Use fixed-interval frame deadlines with GLFW event waits. Takes precedence over preciseFramePacer.
+	efficientFramePacer = false
+	#Reject vanilla experience orbs outside the camera frustum before regular renderer work.
+	earlyOrbCull = true
+	#Reject vanilla dropped items outside the camera frustum before regular renderer work.
+	earlyItemCull = true
+	#Spread distant light-triggered mesh invalidations across frames. Client light data updates normally.
+	lightRebuildBudget = true
+	#Store Unihex glyph rows in compact LZ4 strips. Applies on the next resource reload.
+	compactUnihex = true
+	#Trial lower world resolution on GPU-bound scenes. HUD remains at display resolution.
+	dynamicWorldResolution = false
