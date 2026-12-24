@@ -1,0 +1,8 @@
+name = "colorfulpipes-2.4.5-fix1"
+filename = "colorfulpipes-2.4.5-fix1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "814bc7adbc36f9db677123a959f0849744b688a6844986946d8ab6d28fa17d41db5320a3e7e3c94d7abfc75e560bb536719557aa059a34dfdf047e5f7d6fd0bb"
+url = "https://cdn.modrinth.com/data/Bug7e6Xo/versions/eYgbemlq/colorfulpipes-2.4.5-fix1.jar"

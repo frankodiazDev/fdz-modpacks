@@ -1,0 +1,8 @@
+name = "flerovium-neoforge-1.21.1-1.2.1-all"
+filename = "flerovium-neoforge-1.21.1-1.2.1-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "b9528b75ee30b589c8955426e45370486865a213dd68ad8d97464e77a80f41a2bddec2c24f3e21a873b84a6f5da78062b45c044e65b3f2cf7c5523170963b365"
+url = "https://cdn.modrinth.com/data/4Rh1Mobu/versions/Qb7RuLp3/flerovium-neoforge-1.21.1-1.2.1-all.jar"

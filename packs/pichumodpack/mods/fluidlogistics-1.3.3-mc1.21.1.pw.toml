@@ -1,0 +1,8 @@
+name = "fluidlogistics-1.3.3-mc1.21.1"
+filename = "fluidlogistics-1.3.3-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "c85eb204aea5820ec1d0ac0c5c987eb3d5d3be98583f3e8337b513908ea22897e176b7fbfd690e441b85e6fabe1d323f7e4b017d3bc85fd6cbfcbf0bf70e4271"
+url = "https://cdn.modrinth.com/data/g4AWLVIr/versions/OrnAMJBN/fluidlogistics-1.3.3-mc1.21.1.jar"

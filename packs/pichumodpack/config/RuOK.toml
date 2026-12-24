@@ -8,7 +8,7 @@ whiteListedEntities = []
 BlackTagListEntity = []
 WhiteTagListEntity = []
 isAlwaysShowItemCount = true
-startTime = 85.91
+startTime = 79.173
 Hud = false
 HudRXTX = false
 HudFPS = false
@@ -48,7 +48,7 @@ EntityRenderPerformance = false
 CullMode = "COMPATIBILITY"
 ParticleFastCollision = false
 ParticleLazyBrightness = false
-CullBlockEntity = true
+CullBlockEntity = false
 CullEntity = true
 CullParticle = true
 

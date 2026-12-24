@@ -16,14 +16,14 @@
       "nombre": "PichuModpack",
       "descripcion": "Modpack oficial del servidor PichuCraft.",
       "icono": "icon.png",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "minecraft": "1.21.1",
       "loader": {
         "tipo": "neoforge",
         "version": "21.1.266"
       },
-      "actualizado": "2026-12-19",
-      "notas": "Se añade ForgeRust 0.1.7.4 alfa, se desactiva la optimización de entidades de objetos de Leaky y se sube el límite de FPS inicial a 260. RAM mínima: 2,5 GB."
+      "actualizado": "2026-12-23",
+      "notas": "Se desactiva CullBlockEntity de RuOK para corregir un error, también en las instalaciones existentes. Se agregan Copycats+, Fluid Logistics y Colorful Pipes, se actualizan Sodium, Sable, Flerovium y Create Better FPS, y se quita Chloride."
     },
     {
       "id": "prueba-oculto",
